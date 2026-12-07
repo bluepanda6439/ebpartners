@@ -319,6 +319,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Jak rozpocząć współpracę?",
                             "answer": "Przekaż nam informację o rodzaju sprawy, wykaz wymaganych załączników lub wezwanie urzędu oraz posiadaną dokumentację. Ustalimy zakres pomocy administracyjnej."
+                        },
+                        {
+                            "question": "Czy pracujecie tylko we Wrocławiu?",
+                            "answer": "Nasze biuro jest we Wrocławiu, ale pomagamy też zdalnie. Dokumenty i pytania można przesłać elektronicznie, a jeśli potrzebne jest spotkanie, umawiamy je z wyprzedzeniem."
+                        },
+                        {
+                            "question": "Ile kosztuje Wasza pomoc?",
+                            "answer": "Cena zależy od rodzaju sprawy i zakresu pomocy. Podajemy ją po krótkiej rozmowie, zanim zaczniemy pracę."
+                        },
+                        {
+                            "question": "W jakich językach możemy rozmawiać?",
+                            "answer": "Możesz pisać do nas po angielsku lub po polsku. Jeśli łatwiej Ci w innym języku, daj znać, a znajdziemy sposób, żeby się porozumieć."
+                        },
+                        {
+                            "question": "Czy gwarantujecie pozytywną decyzję albo konkretny termin?",
+                            "answer": "Nie. Decyzja i czas rozpatrzenia sprawy zależą od urzędu. Naszą rolą jest pomoc w tym, żeby dokumenty były kompletne, uporządkowane i złożone na czas."
                         }
                     ]
                 },
@@ -335,6 +351,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Czy oferujecie stałą współpracę z firmami?",
                             "answer": "Tak. Możemy ustalić stały zakres pomocy administracyjnej przy dokumentacji pobytowej i związanej z zatrudnieniem, dostosowany do liczby pracowników i potrzeb organizacyjnych firmy."
+                        },
+                        {
+                            "question": "Czy przypominacie, kiedy pracownikom kończą się zezwolenia?",
+                            "answer": "Tak. W ramach kalendarza terminów pilnujemy, kiedy wygasają zezwolenia na pracę i karty pobytu, i przypominamy o tym z wyprzedzeniem, żeby był czas na przygotowanie dokumentów."
+                        },
+                        {
+                            "question": "Jak wygląda stała obsługa?",
+                            "answer": "Ustalamy plan dopasowany do liczby pracowników, ze stałym harmonogramem prac i miesięcznym raportem o stanie dokumentów każdej osoby."
+                        },
+                        {
+                            "question": "Jak ustalacie cenę dla firmy?",
+                            "answer": "Cena zależy od liczby pracowników i zakresu pomocy. Przedstawiamy ją po rozmowie o potrzebach firmy."
+                        },
+                        {
+                            "question": "Czy współpracujecie z firmami spoza Wrocławia?",
+                            "answer": "Tak. Wspieramy pracodawców z całej Polski zdalnie. Dokumenty można przesyłać elektronicznie, a spotkania w razie potrzeby umawiamy z wyprzedzeniem."
                         }
                     ]
                 }
@@ -548,6 +580,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Чи можете ви зв’язатися з установою?",
                             "answer": "Так. Контактуємо з організаційних питань, щодо документів і стану заяви. Перед контактом узгоджуємо необхідну згоду або уповноваження."
+                        },
+                        {
+                            "question": "Ви працюєте тільки у Вроцлаві?",
+                            "answer": "Наш офіс у Вроцлаві, але ми допомагаємо і дистанційно. Документи та запитання можна надіслати електронно, а якщо потрібна зустріч, ми домовляємося про неї заздалегідь."
+                        },
+                        {
+                            "question": "Скільки коштує ваша допомога?",
+                            "answer": "Ціна залежить від типу справи та обсягу допомоги. Ми називаємо її після короткої розмови, до початку роботи."
+                        },
+                        {
+                            "question": "Якими мовами можна спілкуватися?",
+                            "answer": "Ви можете писати нам англійською або польською. Якщо вам зручніше іншою мовою, повідомте нас, і ми знайдемо спосіб порозумітися."
+                        },
+                        {
+                            "question": "Чи гарантуєте ви позитивне рішення або конкретний строк?",
+                            "answer": "Ні. Рішення і строк розгляду залежать від установи. Наше завдання — допомогти, щоб документи були повними, впорядкованими та подані вчасно."
                         }
                     ]
                 },
@@ -564,6 +612,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Чи можете ви зв’язатися з установою?",
                             "answer": "Так. Контактуємо з організаційних питань, щодо документів і стану заяви. Перед контактом узгоджуємо необхідну згоду або уповноваження."
+                        },
+                        {
+                            "question": "Чи нагадуєте ви, коли в працівників закінчуються дозволи?",
+                            "answer": "Так. У межах календаря строків ми стежимо, коли закінчуються дозволи на роботу та карти побуту, і нагадуємо про це заздалегідь, щоб був час підготувати документи."
+                        },
+                        {
+                            "question": "Як виглядає постійне обслуговування?",
+                            "answer": "Ми погоджуємо план відповідно до кількості працівників, з постійним графіком робіт і щомісячним звітом про стан документів кожної особи."
+                        },
+                        {
+                            "question": "Як визначається ціна для компанії?",
+                            "answer": "Ціна залежить від кількості працівників та обсягу допомоги. Ми представляємо її після розмови про потреби компанії."
+                        },
+                        {
+                            "question": "Чи працюєте ви з компаніями не з Вроцлава?",
+                            "answer": "Так. Ми дистанційно підтримуємо роботодавців з усієї Польщі. Документи можна надсилати електронно, а зустрічі за потреби призначаємо заздалегідь."
                         }
                     ]
                 }
@@ -757,6 +821,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Можете ли вы связаться с учреждением?",
                             "answer": "Да. Связываемся по организационным вопросам, документам и статусу заявления. Перед контактом согласуем необходимое согласие или полномочия."
+                        },
+                        {
+                            "question": "Вы работаете только во Вроцлаве?",
+                            "answer": "Наш офис во Вроцлаве, но мы помогаем и дистанционно. Документы и вопросы можно отправить электронно, а если нужна встреча, мы договариваемся о ней заранее."
+                        },
+                        {
+                            "question": "Сколько стоит ваша помощь?",
+                            "answer": "Цена зависит от типа дела и объема помощи. Мы называем ее после короткого разговора, до начала работы."
+                        },
+                        {
+                            "question": "На каких языках можно общаться?",
+                            "answer": "Вы можете писать нам на английском или польском. Если вам удобнее другой язык, сообщите нам, и мы найдем способ понять друг друга."
+                        },
+                        {
+                            "question": "Гарантируете ли вы положительное решение или конкретный срок?",
+                            "answer": "Нет. Решение и срок рассмотрения зависят от учреждения. Наша задача — помочь, чтобы документы были полными, упорядоченными и поданы вовремя."
                         }
                     ]
                 },
@@ -773,6 +853,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Можете ли вы связаться с учреждением?",
                             "answer": "Да. Связываемся по организационным вопросам, документам и статусу заявления. Перед контактом согласуем необходимое согласие или полномочия."
+                        },
+                        {
+                            "question": "Напоминаете ли вы, когда у сотрудников заканчиваются разрешения?",
+                            "answer": "Да. В рамках календаря сроков мы следим, когда истекают разрешения на работу и карты побыту, и заранее напоминаем об этом, чтобы было время подготовить документы."
+                        },
+                        {
+                            "question": "Как выглядит постоянное обслуживание?",
+                            "answer": "Мы согласовываем план с учетом количества сотрудников, с постоянным графиком работ и ежемесячным отчетом о состоянии документов каждого человека."
+                        },
+                        {
+                            "question": "Как определяется цена для компании?",
+                            "answer": "Цена зависит от количества сотрудников и объема помощи. Мы представляем ее после разговора о потребностях компании."
+                        },
+                        {
+                            "question": "Работаете ли вы с компаниями не из Вроцлава?",
+                            "answer": "Да. Мы дистанционно поддерживаем работодателей по всей Польше. Документы можно отправлять электронно, а встречи при необходимости назначаем заранее."
                         }
                     ]
                 }
@@ -966,6 +1062,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "¿Podéis contactar con la oficina?",
                             "answer": "Sí. Contactamos sobre cuestiones organizativas, documentos y estado de solicitudes. Antes del contacto acordamos el consentimiento o la autorización necesarios."
+                        },
+                        {
+                            "question": "¿Trabajáis solo en Wrocław?",
+                            "answer": "Nuestra oficina está en Wrocław, pero también ayudamos a distancia. Los documentos y las preguntas se pueden enviar por vía electrónica y, si hace falta una reunión, la concertamos con antelación."
+                        },
+                        {
+                            "question": "¿Cuánto cuesta vuestra ayuda?",
+                            "answer": "El precio depende del tipo de trámite y del alcance de la ayuda. Te lo indicamos tras una breve conversación, antes de empezar."
+                        },
+                        {
+                            "question": "¿En qué idiomas podemos hablar?",
+                            "answer": "Puedes escribirnos en inglés o en polaco. Si te resulta más fácil otro idioma, avísanos y buscaremos la manera de entendernos."
+                        },
+                        {
+                            "question": "¿Garantizáis una decisión positiva o un plazo concreto?",
+                            "answer": "No. La decisión y el plazo de tramitación dependen de la oficina. Nuestro papel es ayudar a que los documentos estén completos, ordenados y se presenten a tiempo."
                         }
                     ]
                 },
@@ -982,6 +1094,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "¿Podéis contactar con la oficina?",
                             "answer": "Sí. Contactamos sobre cuestiones organizativas, documentos y estado de solicitudes. Antes del contacto acordamos el consentimiento o la autorización necesarios."
+                        },
+                        {
+                            "question": "¿Nos avisáis cuando caducan los permisos de los trabajadores?",
+                            "answer": "Sí. Con el calendario de plazos controlamos cuándo vencen los permisos de trabajo y las tarjetas de residencia y avisamos con antelación, para que haya tiempo de preparar los documentos."
+                        },
+                        {
+                            "question": "¿Cómo funciona el servicio continuo?",
+                            "answer": "Acordamos un plan según el número de trabajadores, con un calendario fijo de trabajo y un informe mensual sobre el estado de los documentos de cada persona."
+                        },
+                        {
+                            "question": "¿Cómo se fija el precio para una empresa?",
+                            "answer": "El precio depende del número de trabajadores y del alcance de la ayuda. Lo presentamos tras hablar sobre las necesidades de la empresa."
+                        },
+                        {
+                            "question": "¿Trabajáis con empresas fuera de Wrocław?",
+                            "answer": "Sí. Apoyamos a distancia a empleadores de toda Polonia. Los documentos se pueden enviar por vía electrónica y, si hace falta, concertamos reuniones con antelación."
                         }
                     ]
                 }
@@ -1175,6 +1303,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Munogona kutaura nehofisi here?",
                             "answer": "Hongu. Tinotaura nezvekuronga mabasa, magwaro nemamiriro emaapplication. Tinotanga tawirirana pamusoro pemvumo inodiwa."
+                        },
+                        {
+                            "question": "Munoshanda muWrocław chete here?",
+                            "answer": "Hofisi yedu iri muWrocław, asi tinobatsirawo tiri kure. Magwaro nemibvunzo zvinogona kutumirwa nemagetsi, uye kana musangano uchidiwa, tinourongera nguva isati yasvika."
+                        },
+                        {
+                            "question": "Rubatsiro rwenyu runodhura marii?",
+                            "answer": "Mutengo unoenderana nerudzi rwenyaya uye nehukuru hwerubatsiro. Tinokuudza mutengo mushure mekukurukura kwenguva pfupi, tisati tatanga basa."
+                        },
+                        {
+                            "question": "Tinogona kutaura nemitauro ipi?",
+                            "answer": "Unogona kutinyorera neChirungu kana nechiPolish. Kana uchinzwisisa zviri nyore nemumwe mutauro, tiudze, uye tichatsvaga nzira yekunzwisisana."
+                        },
+                        {
+                            "question": "Munovimbisa here mhinduro yakanaka kana nguva chaiyo?",
+                            "answer": "Kwete. Sarudzo nenguva yekugadzirisa nyaya zvinoenderana nehofisi. Basa redu nderekubatsira kuti magwaro ave akakwana, akarongeka uye aendeswa nenguva."
                         }
                     ]
                 },
@@ -1191,6 +1335,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Munogona kutaura nehofisi here?",
                             "answer": "Hongu. Tinotaura nezvekuronga mabasa, magwaro nemamiriro emaapplication. Tinotanga tawirirana pamusoro pemvumo inodiwa."
+                        },
+                        {
+                            "question": "Munotiyeuchidza here kana mvumo dzevashandi dzava kupera?",
+                            "answer": "Hongu. Muchirongwa chemazuva, tinotarisa kuti mvumo dzebasa nemakadhi ekugara zvinopera rini, uye tinokuyeuchidzai nguva isati yasvika, kuti pave nenguva yekugadzirira magwaro."
+                        },
+                        {
+                            "question": "Rubatsiro rwenguva dzose runoshanda sei?",
+                            "answer": "Tinobvumirana pahurongwa hunoenderana nehuwandu hwevashandi, nehurongwa hwebasa hwakatsiga uye nemushumo wemwedzi wega wega pamusoro pemagwaro emunhu wega wega."
+                        },
+                        {
+                            "question": "Mutengo wekambani unotarwa sei?",
+                            "answer": "Mutengo unoenderana nehuwandu hwevashandi uye nehukuru hwerubatsiro. Tinokuratidzai mushure mekukurukura nezvezvinodiwa nekambani yenyu."
+                        },
+                        {
+                            "question": "Munoshanda nemakambani ari kunze kweWrocław here?",
+                            "answer": "Hongu. Tinotsigira vashandirwi munyika yose yePoland tiri kure. Magwaro anogona kutumirwa nemagetsi, uye misangano tinoironga nguva isati yasvika kana ichidiwa."
                         }
                     ]
                 }
@@ -1384,6 +1544,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Kurumla iletişime geçebilir misiniz?",
                             "answer": "Evet. Organizasyon, belgeler ve başvuru durumu hakkında iletişim kuruyoruz. Öncesinde gerekli izin veya yetkilendirmeyi belirliyoruz."
+                        },
+                        {
+                            "question": "Sadece Wrocław'da mı çalışıyorsunuz?",
+                            "answer": "Ofisimiz Wrocław'da, ancak uzaktan da yardımcı oluyoruz. Belgeler ve sorular elektronik olarak gönderilebilir; bir görüşme gerekirse önceden randevu ayarlıyoruz."
+                        },
+                        {
+                            "question": "Yardımınızın ücreti ne kadar?",
+                            "answer": "Ücret, işlemin türüne ve yardımın kapsamına bağlıdır. Kısa bir görüşmeden sonra, çalışmaya başlamadan önce fiyatı bildiriyoruz."
+                        },
+                        {
+                            "question": "Hangi dillerde konuşabiliriz?",
+                            "answer": "Bize İngilizce veya Lehçe yazabilirsiniz. Başka bir dil sizin için daha kolaysa bize bildirin, anlaşmanın bir yolunu bulalım."
+                        },
+                        {
+                            "question": "Olumlu bir karar veya belirli bir süre garanti ediyor musunuz?",
+                            "answer": "Hayır. Karar ve işlem süresi kuruma bağlıdır. Bizim görevimiz, belgelerin eksiksiz, düzenli ve zamanında teslim edilmesine yardımcı olmaktır."
                         }
                     ]
                 },
@@ -1400,6 +1576,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Kurumla iletişime geçebilir misiniz?",
                             "answer": "Evet. Organizasyon, belgeler ve başvuru durumu hakkında iletişim kuruyoruz. Öncesinde gerekli izin veya yetkilendirmeyi belirliyoruz."
+                        },
+                        {
+                            "question": "Çalışanların izinlerinin süresi dolmak üzereyken hatırlatıyor musunuz?",
+                            "answer": "Evet. Süre takvimi kapsamında çalışma izinlerinin ve oturma kartlarının ne zaman sona erdiğini takip ediyor ve belgeleri hazırlamaya zaman kalması için önceden hatırlatıyoruz."
+                        },
+                        {
+                            "question": "Sürekli hizmet nasıl işliyor?",
+                            "answer": "Çalışan sayısına uygun, sabit bir iş takvimi ve her kişinin belgelerinin durumunu gösteren aylık bir rapor içeren bir plan üzerinde anlaşıyoruz."
+                        },
+                        {
+                            "question": "Şirketler için fiyat nasıl belirleniyor?",
+                            "answer": "Fiyat, çalışan sayısına ve yardımın kapsamına bağlıdır. Şirketinizin ihtiyaçlarını konuştuktan sonra fiyatı sunuyoruz."
+                        },
+                        {
+                            "question": "Wrocław dışındaki şirketlerle de çalışıyor musunuz?",
+                            "answer": "Evet. Polonya'nın her yerindeki işverenlere uzaktan destek veriyoruz. Belgeler elektronik olarak gönderilebilir; gerektiğinde görüşmeleri önceden ayarlıyoruz."
                         }
                     ]
                 }
