@@ -68,7 +68,7 @@ export function FinalCtaSection({ copy, formStatus, waGreeting }: FinalCtaSectio
               </a>
 
               <div className="divide-y divide-white/10">
-                {contactPhones.map((contact) => (
+                {contactPhones.slice(0, 1).map((contact) => (
                   <div
                     key={contact.phone}
                     className="grid gap-3 py-5 first:pt-5 last:pb-0 sm:grid-cols-[1fr_auto] sm:items-center"

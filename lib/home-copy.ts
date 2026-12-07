@@ -152,7 +152,7 @@ const en: HomeCopy = {
     eyebrow: "How we work",
     title: "Four steps, no guesswork.",
     items: [
-      { title: "Conversation", description: "You describe your situation and the office deadline. We agree the scope of help." },
+      { title: "Conversation", description: "You describe your situation and the office deadline. We agree the scope of help and quote the price after the conversation." },
       { title: "Checklist", description: "You get a list of documents based on the office’s requirements." },
       { title: "Preparation", description: "We collect attachments and fill in applications ready for signature." },
       { title: "Contact with the office", description: "We keep track of appointments, requests and the status of your case." },
@@ -250,7 +250,7 @@ const pl: HomeCopy = {
     eyebrow: "Jak pracujemy",
     title: "Cztery kroki, zero zgadywania.",
     items: [
-      { title: "Rozmowa", description: "Opisujesz sytuację i termin z urzędu. Ustalamy zakres pomocy." },
+      { title: "Rozmowa", description: "Opisujesz sytuację i termin z urzędu. Ustalamy zakres pomocy, a wycenę podajemy po rozmowie." },
       { title: "Lista kontrolna", description: "Dostajesz listę dokumentów według wykazu urzędu." },
       { title: "Przygotowanie", description: "Kompletujemy załączniki i wypełniamy wnioski do podpisu." },
       { title: "Kontakt z urzędem", description: "Pilnujemy wizyt, wezwań i statusu sprawy." },
@@ -348,7 +348,7 @@ const uk: HomeCopy = {
     eyebrow: "Як ми працюємо",
     title: "Чотири кроки без здогадок.",
     items: [
-      { title: "Розмова", description: "Ви описуєте ситуацію та строк від установи. Ми погоджуємо обсяг допомоги." },
+      { title: "Розмова", description: "Ви описуєте ситуацію та строк від установи. Ми погоджуємо обсяг допомоги, а вартість називаємо після розмови." },
       { title: "Список документів", description: "Ви отримуєте перелік документів відповідно до вимог установи." },
       { title: "Підготовка", description: "Збираємо додатки та заповнюємо заяви для підпису." },
       { title: "Зв'язок з установою", description: "Стежимо за візитами, вимогами та статусом справи." },
@@ -446,7 +446,7 @@ const ru: HomeCopy = {
     eyebrow: "Как мы работаем",
     title: "Четыре шага без догадок.",
     items: [
-      { title: "Разговор", description: "Вы описываете ситуацию и срок от учреждения. Мы согласуем объём помощи." },
+      { title: "Разговор", description: "Вы описываете ситуацию и срок от учреждения. Мы согласуем объём помощи, а стоимость называем после разговора." },
       { title: "Список документов", description: "Вы получаете перечень документов по требованиям учреждения." },
       { title: "Подготовка", description: "Собираем приложения и заполняем заявления для подписи." },
       { title: "Связь с учреждением", description: "Следим за визитами, требованиями и статусом дела." },
@@ -544,7 +544,7 @@ const es: HomeCopy = {
     eyebrow: "Cómo trabajamos",
     title: "Cuatro pasos, sin adivinar.",
     items: [
-      { title: "Conversación", description: "Nos cuentas tu situación y el plazo de la oficina. Acordamos el alcance de la ayuda." },
+      { title: "Conversación", description: "Nos cuentas tu situación y el plazo de la oficina. Acordamos el alcance de la ayuda y te damos el presupuesto tras la conversación." },
       { title: "Lista de documentos", description: "Recibes la lista de documentos según los requisitos de la oficina." },
       { title: "Preparación", description: "Reunimos los anexos y rellenamos las solicitudes listas para firmar." },
       { title: "Contacto con la oficina", description: "Seguimos las citas, los requerimientos y el estado de tu caso." },
@@ -642,7 +642,7 @@ const sn: HomeCopy = {
     eyebrow: "Mashandiro atinoita",
     title: "Matanho mana, pasina kufungidzira.",
     items: [
-      { title: "Hurukuro", description: "Unotsanangura mamiriro ako nezuva rakatarwa nehofisi. Tinobvumirana pamabatsiro." },
+      { title: "Hurukuro", description: "Unotsanangura mamiriro ako nezuva rakatarwa nehofisi. Tinobvumirana pamabatsiro, uye mutengo tinokuudza pashure pehurukuro." },
       { title: "Rondedzero yemagwaro", description: "Unowana rondedzero yemagwaro zvichienderana nezvinodiwa nehofisi." },
       { title: "Kugadzirira", description: "Tinounganidza magwaro tozadza zvikumbiro zvakagadzirira kusainwa." },
       { title: "Kutaura nehofisi", description: "Tinotarisa mazuva ekushanya, tsamba nemamiriro enyaya yako." },
@@ -740,7 +740,7 @@ const tr: HomeCopy = {
     eyebrow: "Nasıl çalışıyoruz",
     title: "Dört adım, tahmin yok.",
     items: [
-      { title: "Görüşme", description: "Durumunuzu ve kurumun verdiği süreyi anlatırsınız. Yardımın kapsamını belirleriz." },
+      { title: "Görüşme", description: "Durumunuzu ve kurumun verdiği süreyi anlatırsınız. Yardımın kapsamını belirler, ücreti görüşmeden sonra bildiririz." },
       { title: "Belge listesi", description: "Kurumun şartlarına göre belge listesini alırsınız." },
       { title: "Hazırlık", description: "Ekleri toplar, başvuruları imzaya hazır şekilde doldururuz." },
       { title: "Kurumla iletişim", description: "Randevuları, yazıları ve dosyanızın durumunu takip ederiz." },

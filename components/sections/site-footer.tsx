@@ -35,7 +35,7 @@ export function SiteFooter({
         </div>
         <div className="flex flex-col gap-2">
           <p className={heading}>{copy.contact}</p>
-          {contactPhones.map((contact) => (
+          {contactPhones.slice(0, 1).map((contact) => (
             <span key={contact.phone} className="flex flex-wrap items-center gap-3">
               <a href={contact.href} className="hover:text-white">
                 {contact.phone}

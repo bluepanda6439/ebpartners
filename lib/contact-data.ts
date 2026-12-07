@@ -1,5 +1,6 @@
 export const contactEmail = "kontakt@ebpartners.pl";
 
+// Pierwszy numer (Benna) to kontakt dla klientów; na stronie pokazujemy tylko jego.
 export const contactPhones = [
   {
     name: "Benna Hanyani",
