@@ -1,5 +1,6 @@
 export const contactEmail = "kontakt@ebpartners.pl";
 
+// Pierwszy numer (Benna) to kontakt dla klientów; na stronie pokazujemy tylko jego.
 export const contactPhones = [
   {
     name: "Benna Hanyani",
@@ -28,10 +29,16 @@ export const contactLocation = {
 export const socialLinks = [
   {
     label: "Facebook",
-    href: "#",
+    href: "", // brak adresu, link się nie wyświetla
   },
   {
     label: "Instagram",
-    href: "#",
+    href: "https://www.instagram.com/eb._.partners/",
   },
 ];
+
+/** Link do WhatsApp z gotowym początkiem wiadomości (domyślnie główny numer). */
+export function whatsappLink(text: string, contactIndex = 0) {
+  const base = contactPhones[contactIndex]?.whatsappHref ?? contactPhones[0].whatsappHref;
+  return `${base}?text=${encodeURIComponent(text)}`;
+}

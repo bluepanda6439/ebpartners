@@ -93,6 +93,7 @@ export type SiteCopy = {
         title: string;
         description: string;
         emailLabel: string;
+        phoneLabel: string;
         openMap: string;
         form: {
             name: string;
@@ -121,7 +122,8 @@ const englishTeamMembers = [
         "name": "Chido Bennadette Hanyani",
         "shortName": "Benna",
         "paragraphs": [
-            "Benna brings over 8 years of international professional experience, including work in Malaysia, South Africa and Poland.",
+            "Chido Bennadette Hanyani, known to her clients as Benna, has over 8 years of international professional experience, including in migration, employment, compliance and corporate matters.",
+            "Having worked in Malaysia, South Africa and Poland, she understands first-hand what it means to start life and work in a new country. At E&B Partners, she helps clients go through formalities calmly, with a clear plan for the next steps.",
             "She holds an LLB Laws degree from the University of London and an LLM in International and European Law from the University of Wroclaw."
         ]
     },
@@ -129,8 +131,9 @@ const englishTeamMembers = [
         "name": "Ewelina Bojczuk",
         "shortName": "Ewelina",
         "paragraphs": [
-            "Ewelina has over 9 years of experience working with individuals and businesses. At E&B Partners, she helps organize documents and administrative paperwork.",
-            "She holds a Master's degree in Law from the University of Silesia in Katowice."
+            "Ewelina Bojczuk has over 9 years of experience supporting individuals, entrepreneurs and companies in administrative, employment, corporate and migration-related matters.",
+            "She knows the Polish administrative system and how offices work in practice. At E&B Partners, she helps foreign nationals and companies organize their documents, employer obligations and migration procedures.",
+            "She holds a Master's degree in Law from the University of Silesia in Katowice. Her approach is structured and precise, so that complex procedures become easier to understand and manage."
         ]
     }
 ];
@@ -189,6 +192,7 @@ const en: SiteCopy = {
         title: "Tell us what you need to solve.",
         description: "Tell us which formality you need help with, the deadline stated by the office and which documents you already have.",
         emailLabel: "E-mail",
+        phoneLabel: "Contact number",
         openMap: "Open map",
         form: {
             name: "Name and surname *",
@@ -317,6 +321,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Jak rozpocząć współpracę?",
                             "answer": "Przekaż nam informację o rodzaju sprawy, wykaz wymaganych załączników lub wezwanie urzędu oraz posiadaną dokumentację. Ustalimy zakres pomocy administracyjnej."
+                        },
+                        {
+                            "question": "Czy pracujecie tylko we Wrocławiu?",
+                            "answer": "Nasze biuro jest we Wrocławiu, ale pomagamy też zdalnie. Dokumenty i pytania można przesłać elektronicznie, a jeśli potrzebne jest spotkanie, umawiamy je z wyprzedzeniem."
+                        },
+                        {
+                            "question": "Ile kosztuje Wasza pomoc?",
+                            "answer": "Cena zależy od rodzaju sprawy i zakresu pomocy. Podajemy ją po krótkiej rozmowie, zanim zaczniemy pracę."
+                        },
+                        {
+                            "question": "W jakich językach możemy rozmawiać?",
+                            "answer": "Możesz pisać do nas po angielsku lub po polsku. Jeśli łatwiej Ci w innym języku, daj znać, a znajdziemy sposób, żeby się porozumieć."
+                        },
+                        {
+                            "question": "Czy gwarantujecie pozytywną decyzję albo konkretny termin?",
+                            "answer": "Nie. Decyzja i czas rozpatrzenia sprawy zależą od urzędu. Naszą rolą jest pomoc w tym, żeby dokumenty były kompletne, uporządkowane i złożone na czas."
                         }
                     ]
                 },
@@ -333,6 +353,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Czy oferujecie stałą współpracę z firmami?",
                             "answer": "Tak. Możemy ustalić stały zakres pomocy administracyjnej przy dokumentacji pobytowej i związanej z zatrudnieniem, dostosowany do liczby pracowników i potrzeb organizacyjnych firmy."
+                        },
+                        {
+                            "question": "Czy przypominacie, kiedy pracownikom kończą się zezwolenia?",
+                            "answer": "Tak. W ramach kalendarza terminów pilnujemy, kiedy wygasają zezwolenia na pracę i karty pobytu, i przypominamy o tym z wyprzedzeniem, żeby był czas na przygotowanie dokumentów."
+                        },
+                        {
+                            "question": "Jak wygląda stała obsługa?",
+                            "answer": "Ustalamy plan dopasowany do liczby pracowników, ze stałym harmonogramem prac i miesięcznym raportem o stanie dokumentów każdej osoby."
+                        },
+                        {
+                            "question": "Jak ustalacie cenę dla firmy?",
+                            "answer": "Cena zależy od liczby pracowników i zakresu pomocy. Przedstawiamy ją po rozmowie o potrzebach firmy."
+                        },
+                        {
+                            "question": "Czy współpracujecie z firmami spoza Wrocławia?",
+                            "answer": "Tak. Wspieramy pracodawców z całej Polski zdalnie. Dokumenty można przesyłać elektronicznie, a spotkania w razie potrzeby umawiamy z wyprzedzeniem."
                         }
                     ]
                 }
@@ -408,7 +444,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna ma ponad 8 lat międzynarodowego doświadczenia zawodowego, zdobytego między innymi w Malezji, Republice Południowej Afryki i Polsce.",
+                        "Chido Bennadette Hanyani, dla klientów Benna, ma ponad 8 lat międzynarodowego doświadczenia zawodowego, m.in. w obszarze migracji, zatrudnienia, compliance i spraw korporacyjnych.",
+                        "Pracowała w Malezji, RPA i Polsce, więc dobrze rozumie sytuację osób, które zaczynają życie i pracę w nowym kraju. W E&B Partners pomaga klientom przejść przez formalności spokojnie, z jasnym planem kolejnych kroków.",
                         "Ukończyła studia prawnicze (LLB) na Uniwersytecie Londyńskim oraz prawo międzynarodowe i europejskie (LLM) na Uniwersytecie Wrocławskim."
                     ]
                 },
@@ -416,8 +453,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina ma ponad 9 lat doświadczenia we współpracy z osobami indywidualnymi i firmami. W E&B Partners pomaga uporządkować dokumenty i formalności administracyjne.",
-                        "Ukończyła studia magisterskie na kierunku Nauki Prawne na Uniwersytecie Śląskim w Katowicach."
+                        "Ewelina Bojczuk ma ponad 9 lat doświadczenia we wspieraniu osób indywidualnych, przedsiębiorców i firm w sprawach administracyjnych, pracowniczych, korporacyjnych i migracyjnych.",
+                        "Dobrze zna polski system administracyjny i sposób pracy urzędów. W E&B Partners pomaga cudzoziemcom i firmom uporządkować dokumenty, obowiązki pracodawcy i procedury migracyjne.",
+                        "Ukończyła studia magisterskie na kierunku Nauki Prawne na Uniwersytecie Śląskim w Katowicach. Pracuje w sposób uporządkowany i precyzyjny, tak żeby złożone procedury były łatwiejsze do zrozumienia."
                     ]
                 }
             ],
@@ -427,6 +465,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Powiedz nam, co trzeba rozwiązać.",
             description: "Prześlij informację o formalności, terminie wskazanym przez urząd i dokumentach, które już masz.",
             emailLabel: "E-mail",
+            phoneLabel: "Numer kontaktowy",
             openMap: "Otwórz mapę",
             form: {
                 name: "Imię i nazwisko *",
@@ -544,6 +583,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Чи можете ви зв’язатися з установою?",
                             "answer": "Так. Контактуємо з організаційних питань, щодо документів і стану заяви. Перед контактом узгоджуємо необхідну згоду або уповноваження."
+                        },
+                        {
+                            "question": "Ви працюєте тільки у Вроцлаві?",
+                            "answer": "Наш офіс у Вроцлаві, але ми допомагаємо і дистанційно. Документи та запитання можна надіслати електронно, а якщо потрібна зустріч, ми домовляємося про неї заздалегідь."
+                        },
+                        {
+                            "question": "Скільки коштує ваша допомога?",
+                            "answer": "Ціна залежить від типу справи та обсягу допомоги. Ми називаємо її після короткої розмови, до початку роботи."
+                        },
+                        {
+                            "question": "Якими мовами можна спілкуватися?",
+                            "answer": "Ви можете писати нам англійською або польською. Якщо вам зручніше іншою мовою, повідомте нас, і ми знайдемо спосіб порозумітися."
+                        },
+                        {
+                            "question": "Чи гарантуєте ви позитивне рішення або конкретний строк?",
+                            "answer": "Ні. Рішення і строк розгляду залежать від установи. Наше завдання — допомогти, щоб документи були повними, впорядкованими та подані вчасно."
                         }
                     ]
                 },
@@ -560,6 +615,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Чи можете ви зв’язатися з установою?",
                             "answer": "Так. Контактуємо з організаційних питань, щодо документів і стану заяви. Перед контактом узгоджуємо необхідну згоду або уповноваження."
+                        },
+                        {
+                            "question": "Чи нагадуєте ви, коли в працівників закінчуються дозволи?",
+                            "answer": "Так. У межах календаря строків ми стежимо, коли закінчуються дозволи на роботу та карти побуту, і нагадуємо про це заздалегідь, щоб був час підготувати документи."
+                        },
+                        {
+                            "question": "Як виглядає постійне обслуговування?",
+                            "answer": "Ми погоджуємо план відповідно до кількості працівників, з постійним графіком робіт і щомісячним звітом про стан документів кожної особи."
+                        },
+                        {
+                            "question": "Як визначається ціна для компанії?",
+                            "answer": "Ціна залежить від кількості працівників та обсягу допомоги. Ми представляємо її після розмови про потреби компанії."
+                        },
+                        {
+                            "question": "Чи працюєте ви з компаніями не з Вроцлава?",
+                            "answer": "Так. Ми дистанційно підтримуємо роботодавців з усієї Польщі. Документи можна надсилати електронно, а зустрічі за потреби призначаємо заздалегідь."
                         }
                     ]
                 }
@@ -615,7 +686,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Бенна має понад 8 років міжнародного професійного досвіду, зокрема в Малайзії, Південній Африці та Польщі.",
+                        "Чідо Беннадетт Ханьяні, для клієнтів Бенна, має понад 8 років міжнародного професійного досвіду, зокрема у сферах міграції, працевлаштування, compliance та корпоративних питань.",
+                        "Вона працювала в Малайзії, Південній Африці та Польщі, тож добре розуміє, що означає починати життя і роботу в новій країні. В E&B Partners вона допомагає клієнтам спокійно пройти формальності, з чітким планом наступних кроків.",
                         "Вона має ступінь LLB Laws Університету Лондона та LLM з міжнародного і європейського права Вроцлавського університету."
                     ]
                 },
@@ -623,8 +695,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Евеліна має понад 9 років досвіду роботи з приватними особами та компаніями. В E&B Partners допомагає впорядкувати документи й адміністративні формальності.",
-                        "Вона має магістерський ступінь з права Сілезького університету в Катовіце."
+                        "Евеліна Бойчук має понад 9 років досвіду підтримки приватних осіб, підприємців і компаній в адміністративних, трудових, корпоративних та міграційних питаннях.",
+                        "Вона добре знає польську адміністративну систему і те, як працюють установи на практиці. В E&B Partners допомагає іноземцям і компаніям упорядкувати документи, обов'язки роботодавця та міграційні процедури.",
+                        "Вона має магістерський ступінь з права Сілезького університету в Катовіце. Працює впорядковано й точно, щоб складні процедури було легше зрозуміти."
                     ]
                 }
             ],
@@ -634,6 +707,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Розкажіть, що потрібно вирішити.",
             description: "Повідомте про формальність, строк, зазначений установою, та документи, які вже маєте.",
             emailLabel: "E-mail",
+            phoneLabel: "Контактний номер",
             openMap: "Відкрити мапу",
             form: {
                 name: "Ім'я та прізвище *",
@@ -751,6 +825,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Можете ли вы связаться с учреждением?",
                             "answer": "Да. Связываемся по организационным вопросам, документам и статусу заявления. Перед контактом согласуем необходимое согласие или полномочия."
+                        },
+                        {
+                            "question": "Вы работаете только во Вроцлаве?",
+                            "answer": "Наш офис во Вроцлаве, но мы помогаем и дистанционно. Документы и вопросы можно отправить электронно, а если нужна встреча, мы договариваемся о ней заранее."
+                        },
+                        {
+                            "question": "Сколько стоит ваша помощь?",
+                            "answer": "Цена зависит от типа дела и объема помощи. Мы называем ее после короткого разговора, до начала работы."
+                        },
+                        {
+                            "question": "На каких языках можно общаться?",
+                            "answer": "Вы можете писать нам на английском или польском. Если вам удобнее другой язык, сообщите нам, и мы найдем способ понять друг друга."
+                        },
+                        {
+                            "question": "Гарантируете ли вы положительное решение или конкретный срок?",
+                            "answer": "Нет. Решение и срок рассмотрения зависят от учреждения. Наша задача — помочь, чтобы документы были полными, упорядоченными и поданы вовремя."
                         }
                     ]
                 },
@@ -767,6 +857,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Можете ли вы связаться с учреждением?",
                             "answer": "Да. Связываемся по организационным вопросам, документам и статусу заявления. Перед контактом согласуем необходимое согласие или полномочия."
+                        },
+                        {
+                            "question": "Напоминаете ли вы, когда у сотрудников заканчиваются разрешения?",
+                            "answer": "Да. В рамках календаря сроков мы следим, когда истекают разрешения на работу и карты побыту, и заранее напоминаем об этом, чтобы было время подготовить документы."
+                        },
+                        {
+                            "question": "Как выглядит постоянное обслуживание?",
+                            "answer": "Мы согласовываем план с учетом количества сотрудников, с постоянным графиком работ и ежемесячным отчетом о состоянии документов каждого человека."
+                        },
+                        {
+                            "question": "Как определяется цена для компании?",
+                            "answer": "Цена зависит от количества сотрудников и объема помощи. Мы представляем ее после разговора о потребностях компании."
+                        },
+                        {
+                            "question": "Работаете ли вы с компаниями не из Вроцлава?",
+                            "answer": "Да. Мы дистанционно поддерживаем работодателей по всей Польше. Документы можно отправлять электронно, а встречи при необходимости назначаем заранее."
                         }
                     ]
                 }
@@ -822,7 +928,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Бенна имеет более 8 лет международного профессионального опыта, в том числе в Малайзии, Южной Африке и Польше.",
+                        "Чидо Беннадетт Ханьяни, для клиентов Бенна, имеет более 8 лет международного профессионального опыта, в том числе в сферах миграции, трудоустройства, compliance и корпоративных вопросов.",
+                        "Она работала в Малайзии, Южной Африке и Польше, поэтому хорошо понимает, что значит начинать жизнь и работу в новой стране. В E&B Partners она помогает клиентам спокойно пройти формальности, с четким планом следующих шагов.",
                         "Она имеет степень LLB Laws Лондонского университета и LLM по международному и европейскому праву Вроцлавского университета."
                     ]
                 },
@@ -830,8 +937,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Эвелина имеет более 9 лет опыта работы с частными лицами и компаниями. В E&B Partners помогает упорядочить документы и административные формальности.",
-                        "Она имеет степень магистра права Силезского университета в Катовице."
+                        "Эвелина Бойчук имеет более 9 лет опыта поддержки частных лиц, предпринимателей и компаний в административных, трудовых, корпоративных и миграционных вопросах.",
+                        "Она хорошо знает польскую административную систему и то, как учреждения работают на практике. В E&B Partners помогает иностранцам и компаниям упорядочить документы, обязанности работодателя и миграционные процедуры.",
+                        "Она имеет степень магистра права Силезского университета в Катовице. Работает упорядоченно и точно, чтобы сложные процедуры было легче понять."
                     ]
                 }
             ],
@@ -841,6 +949,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Расскажите, что нужно решить.",
             description: "Сообщите о формальности, сроке, указанном учреждением, и документах, которые уже есть.",
             emailLabel: "E-mail",
+            phoneLabel: "Контактный номер",
             openMap: "Открыть карту",
             form: {
                 name: "Имя и фамилия *",
@@ -958,6 +1067,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "¿Podéis contactar con la oficina?",
                             "answer": "Sí. Contactamos sobre cuestiones organizativas, documentos y estado de solicitudes. Antes del contacto acordamos el consentimiento o la autorización necesarios."
+                        },
+                        {
+                            "question": "¿Trabajáis solo en Wrocław?",
+                            "answer": "Nuestra oficina está en Wrocław, pero también ayudamos a distancia. Los documentos y las preguntas se pueden enviar por vía electrónica y, si hace falta una reunión, la concertamos con antelación."
+                        },
+                        {
+                            "question": "¿Cuánto cuesta vuestra ayuda?",
+                            "answer": "El precio depende del tipo de trámite y del alcance de la ayuda. Te lo indicamos tras una breve conversación, antes de empezar."
+                        },
+                        {
+                            "question": "¿En qué idiomas podemos hablar?",
+                            "answer": "Puedes escribirnos en inglés o en polaco. Si te resulta más fácil otro idioma, avísanos y buscaremos la manera de entendernos."
+                        },
+                        {
+                            "question": "¿Garantizáis una decisión positiva o un plazo concreto?",
+                            "answer": "No. La decisión y el plazo de tramitación dependen de la oficina. Nuestro papel es ayudar a que los documentos estén completos, ordenados y se presenten a tiempo."
                         }
                     ]
                 },
@@ -974,6 +1099,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "¿Podéis contactar con la oficina?",
                             "answer": "Sí. Contactamos sobre cuestiones organizativas, documentos y estado de solicitudes. Antes del contacto acordamos el consentimiento o la autorización necesarios."
+                        },
+                        {
+                            "question": "¿Nos avisáis cuando caducan los permisos de los trabajadores?",
+                            "answer": "Sí. Con el calendario de plazos controlamos cuándo vencen los permisos de trabajo y las tarjetas de residencia y avisamos con antelación, para que haya tiempo de preparar los documentos."
+                        },
+                        {
+                            "question": "¿Cómo funciona el servicio continuo?",
+                            "answer": "Acordamos un plan según el número de trabajadores, con un calendario fijo de trabajo y un informe mensual sobre el estado de los documentos de cada persona."
+                        },
+                        {
+                            "question": "¿Cómo se fija el precio para una empresa?",
+                            "answer": "El precio depende del número de trabajadores y del alcance de la ayuda. Lo presentamos tras hablar sobre las necesidades de la empresa."
+                        },
+                        {
+                            "question": "¿Trabajáis con empresas fuera de Wrocław?",
+                            "answer": "Sí. Apoyamos a distancia a empleadores de toda Polonia. Los documentos se pueden enviar por vía electrónica y, si hace falta, concertamos reuniones con antelación."
                         }
                     ]
                 }
@@ -1029,7 +1170,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna cuenta con más de 8 años de experiencia profesional internacional, incluyendo trabajo en Malasia, Sudáfrica y Polonia.",
+                        "Chido Bennadette Hanyani, Benna para sus clientes, cuenta con más de 8 años de experiencia profesional internacional, entre otros en migración, empleo, compliance y asuntos corporativos.",
+                        "Ha trabajado en Malasia, Sudáfrica y Polonia, por lo que entiende bien lo que significa empezar a vivir y trabajar en un nuevo país. En E&B Partners ayuda a los clientes a realizar sus trámites con tranquilidad y con un plan claro de los siguientes pasos.",
                         "Tiene un LLB Laws por la University of London y un LLM en Derecho Internacional y Europeo por la Universidad de Wrocław."
                     ]
                 },
@@ -1037,8 +1179,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina cuenta con más de 9 años de experiencia trabajando con particulares y empresas. En E&B Partners ayuda a organizar documentos y trámites administrativos.",
-                        "Tiene un máster en Derecho por la Universidad de Silesia en Katowice."
+                        "Ewelina Bojczuk cuenta con más de 9 años de experiencia apoyando a particulares, emprendedores y empresas en asuntos administrativos, laborales, corporativos y migratorios.",
+                        "Conoce bien el sistema administrativo polaco y cómo funcionan las oficinas en la práctica. En E&B Partners ayuda a extranjeros y empresas a organizar sus documentos, las obligaciones del empleador y los procedimientos migratorios.",
+                        "Tiene un máster en Derecho por la Universidad de Silesia en Katowice. Trabaja de forma ordenada y precisa, para que los procedimientos complejos sean más fáciles de entender."
                     ]
                 }
             ],
@@ -1048,6 +1191,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Cuéntanos qué necesitas resolver.",
             description: "Indícanos el trámite, el plazo señalado por la oficina y los documentos que ya tienes.",
             emailLabel: "E-mail",
+            phoneLabel: "Número de contacto",
             openMap: "Abrir mapa",
             form: {
                 name: "Nombre y apellidos *",
@@ -1165,6 +1309,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Munogona kutaura nehofisi here?",
                             "answer": "Hongu. Tinotaura nezvekuronga mabasa, magwaro nemamiriro emaapplication. Tinotanga tawirirana pamusoro pemvumo inodiwa."
+                        },
+                        {
+                            "question": "Munoshanda muWrocław chete here?",
+                            "answer": "Hofisi yedu iri muWrocław, asi tinobatsirawo tiri kure. Magwaro nemibvunzo zvinogona kutumirwa nemagetsi, uye kana musangano uchidiwa, tinourongera nguva isati yasvika."
+                        },
+                        {
+                            "question": "Rubatsiro rwenyu runodhura marii?",
+                            "answer": "Mutengo unoenderana nerudzi rwenyaya uye nehukuru hwerubatsiro. Tinokuudza mutengo mushure mekukurukura kwenguva pfupi, tisati tatanga basa."
+                        },
+                        {
+                            "question": "Tinogona kutaura nemitauro ipi?",
+                            "answer": "Unogona kutinyorera neChirungu kana nechiPolish. Kana uchinzwisisa zviri nyore nemumwe mutauro, tiudze, uye tichatsvaga nzira yekunzwisisana."
+                        },
+                        {
+                            "question": "Munovimbisa here mhinduro yakanaka kana nguva chaiyo?",
+                            "answer": "Kwete. Sarudzo nenguva yekugadzirisa nyaya zvinoenderana nehofisi. Basa redu nderekubatsira kuti magwaro ave akakwana, akarongeka uye aendeswa nenguva."
                         }
                     ]
                 },
@@ -1181,6 +1341,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Munogona kutaura nehofisi here?",
                             "answer": "Hongu. Tinotaura nezvekuronga mabasa, magwaro nemamiriro emaapplication. Tinotanga tawirirana pamusoro pemvumo inodiwa."
+                        },
+                        {
+                            "question": "Munotiyeuchidza here kana mvumo dzevashandi dzava kupera?",
+                            "answer": "Hongu. Muchirongwa chemazuva, tinotarisa kuti mvumo dzebasa nemakadhi ekugara zvinopera rini, uye tinokuyeuchidzai nguva isati yasvika, kuti pave nenguva yekugadzirira magwaro."
+                        },
+                        {
+                            "question": "Rubatsiro rwenguva dzose runoshanda sei?",
+                            "answer": "Tinobvumirana pahurongwa hunoenderana nehuwandu hwevashandi, nehurongwa hwebasa hwakatsiga uye nemushumo wemwedzi wega wega pamusoro pemagwaro emunhu wega wega."
+                        },
+                        {
+                            "question": "Mutengo wekambani unotarwa sei?",
+                            "answer": "Mutengo unoenderana nehuwandu hwevashandi uye nehukuru hwerubatsiro. Tinokuratidzai mushure mekukurukura nezvezvinodiwa nekambani yenyu."
+                        },
+                        {
+                            "question": "Munoshanda nemakambani ari kunze kweWrocław here?",
+                            "answer": "Hongu. Tinotsigira vashandirwi munyika yose yePoland tiri kure. Magwaro anogona kutumirwa nemagetsi, uye misangano tinoironga nguva isati yasvika kana ichidiwa."
                         }
                     ]
                 }
@@ -1236,7 +1412,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna ane makore anopfuura 8 eruzivo rwebasa munyika dzakasiyana, kusanganisira Malaysia, South Africa nePoland.",
+                        "Chido Bennadette Hanyani, anozivikanwa nevatengi vake seBenna, ane makore anopfuura 8 eruzivo rwebasa munyika dzakasiyana, kusanganisira nyaya dzekufamba kwevanhu, mabasa, compliance nemakambani.",
+                        "Akashanda kuMalaysia, South Africa nePoland, saka anonzwisisa zvazvinoreva kutanga hupenyu nebasa munyika itsva. MuE&B Partners anobatsira vatengi kupedza magwaro nemutsindo, vaine hurongwa hwakajeka hwematanho anotevera.",
                         "Ane LLB Laws kubva kuUniversity of London uye LLM in International and European Law kubva kuUniversity of Wroclaw."
                     ]
                 },
@@ -1244,8 +1421,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina ane makore anopfuura 9 eruzivo rwekushanda nevanhu nemakambani. MuE&B Partners anobatsira kuronga magwaro nemabasa emahofisi.",
-                        "Ane Master's degree in Law kubva kuUniversity of Silesia in Katowice."
+                        "Ewelina Bojczuk ane makore anopfuura 9 eruzivo rwekutsigira vanhu, vanoita mabhizimusi nemakambani munyaya dzemahofisi, dzemabasa, dzemakambani nedzekufamba kwevanhu.",
+                        "Anoziva zvakanaka masisitimu emahofisi ePoland uye mashandiro awo. MuE&B Partners anobatsira vanhu vekunze nemakambani kuronga magwaro, mabasa evashandirwi nemaitiro ekugara munyika.",
+                        "Ane Master's degree in Law kubva kuUniversity of Silesia in Katowice. Anoshanda zvakarongeka uye nemazvo, kuti maitiro akaoma ave nyore kunzwisisa."
                     ]
                 }
             ],
@@ -1255,6 +1433,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Tiudze zvaunoda kugadzirisa.",
             description: "Tiudzei basa rehofisi ramunoda, zuva rakatarwa nehofisi nemagwaro amuinawo.",
             emailLabel: "E-mail",
+            phoneLabel: "Nhamba yekufonera",
             openMap: "Vhura map",
             form: {
                 name: "Zita nesurname *",
@@ -1372,6 +1551,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Kurumla iletişime geçebilir misiniz?",
                             "answer": "Evet. Organizasyon, belgeler ve başvuru durumu hakkında iletişim kuruyoruz. Öncesinde gerekli izin veya yetkilendirmeyi belirliyoruz."
+                        },
+                        {
+                            "question": "Sadece Wrocław'da mı çalışıyorsunuz?",
+                            "answer": "Ofisimiz Wrocław'da, ancak uzaktan da yardımcı oluyoruz. Belgeler ve sorular elektronik olarak gönderilebilir; bir görüşme gerekirse önceden randevu ayarlıyoruz."
+                        },
+                        {
+                            "question": "Yardımınızın ücreti ne kadar?",
+                            "answer": "Ücret, işlemin türüne ve yardımın kapsamına bağlıdır. Kısa bir görüşmeden sonra, çalışmaya başlamadan önce fiyatı bildiriyoruz."
+                        },
+                        {
+                            "question": "Hangi dillerde konuşabiliriz?",
+                            "answer": "Bize İngilizce veya Lehçe yazabilirsiniz. Başka bir dil sizin için daha kolaysa bize bildirin, anlaşmanın bir yolunu bulalım."
+                        },
+                        {
+                            "question": "Olumlu bir karar veya belirli bir süre garanti ediyor musunuz?",
+                            "answer": "Hayır. Karar ve işlem süresi kuruma bağlıdır. Bizim görevimiz, belgelerin eksiksiz, düzenli ve zamanında teslim edilmesine yardımcı olmaktır."
                         }
                     ]
                 },
@@ -1388,6 +1583,22 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                         {
                             "question": "Kurumla iletişime geçebilir misiniz?",
                             "answer": "Evet. Organizasyon, belgeler ve başvuru durumu hakkında iletişim kuruyoruz. Öncesinde gerekli izin veya yetkilendirmeyi belirliyoruz."
+                        },
+                        {
+                            "question": "Çalışanların izinlerinin süresi dolmak üzereyken hatırlatıyor musunuz?",
+                            "answer": "Evet. Süre takvimi kapsamında çalışma izinlerinin ve oturma kartlarının ne zaman sona erdiğini takip ediyor ve belgeleri hazırlamaya zaman kalması için önceden hatırlatıyoruz."
+                        },
+                        {
+                            "question": "Sürekli hizmet nasıl işliyor?",
+                            "answer": "Çalışan sayısına uygun, sabit bir iş takvimi ve her kişinin belgelerinin durumunu gösteren aylık bir rapor içeren bir plan üzerinde anlaşıyoruz."
+                        },
+                        {
+                            "question": "Şirketler için fiyat nasıl belirleniyor?",
+                            "answer": "Fiyat, çalışan sayısına ve yardımın kapsamına bağlıdır. Şirketinizin ihtiyaçlarını konuştuktan sonra fiyatı sunuyoruz."
+                        },
+                        {
+                            "question": "Wrocław dışındaki şirketlerle de çalışıyor musunuz?",
+                            "answer": "Evet. Polonya'nın her yerindeki işverenlere uzaktan destek veriyoruz. Belgeler elektronik olarak gönderilebilir; gerektiğinde görüşmeleri önceden ayarlıyoruz."
                         }
                     ]
                 }
@@ -1443,7 +1654,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna, Malezya, Güney Afrika ve Polonya dahil olmak üzere 8 yılı aşkın uluslararası mesleki deneyime sahiptir.",
+                        "Müşterilerinin Benna olarak tanıdığı Chido Bennadette Hanyani, göç, istihdam, compliance ve şirket işleri dahil olmak üzere 8 yılı aşkın uluslararası mesleki deneyime sahiptir.",
+                        "Malezya, Güney Afrika ve Polonya'da çalışmış olduğundan yeni bir ülkede hayata ve işe başlamanın ne demek olduğunu iyi bilir. E&B Partners'ta müşterilerin işlemleri sakin bir şekilde ve sonraki adımların net bir planıyla tamamlamasına yardımcı olur.",
                         "University of London'dan LLB Laws ve Wrocław Üniversitesi'nden Uluslararası ve Avrupa Hukuku alanında LLM derecesine sahiptir."
                     ]
                 },
@@ -1451,8 +1663,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina, bireyler ve şirketlerle çalışmada 9 yılı aşkın deneyime sahiptir. E&B Partners’ta belgelerin ve idari evrak işlemlerinin düzenlenmesine yardımcı olur.",
-                        "Katowice'deki Silezya Üniversitesi'nden Hukuk alanında yüksek lisans derecesine sahiptir."
+                        "Ewelina Bojczuk, bireyleri, girişimcileri ve şirketleri idari, çalışma, şirket ve göçle ilgili konularda destekleme alanında 9 yılı aşkın deneyime sahiptir.",
+                        "Polonya idari sistemini ve kurumların pratikte nasıl çalıştığını iyi bilir. E&B Partners'ta yabancıların ve şirketlerin belgelerini, işveren yükümlülüklerini ve göç prosedürlerini düzenlemelerine yardımcı olur.",
+                        "Katowice'deki Silezya Üniversitesi'nden Hukuk alanında yüksek lisans derecesine sahiptir. Karmaşık prosedürlerin daha kolay anlaşılması için düzenli ve titiz çalışır."
                     ]
                 }
             ],
@@ -1462,6 +1675,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Çözmeniz gereken konuyu bize anlatın.",
             description: "İşlemi, kurumun belirttiği son tarihi ve elinizdeki belgeleri bize bildirin.",
             emailLabel: "E-mail",
+            phoneLabel: "İletişim numarası",
             openMap: "Haritayı aç",
             form: {
                 name: "Ad ve soyad *",

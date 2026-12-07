@@ -1,61 +1,72 @@
-import Image from "next/image";
-
 import { Container } from "@/components/layout/container";
+import Image from "next/image";
 import { assetPath } from "@/lib/asset-path";
-import type { SiteCopy } from "@/lib/i18n";
+import { ArrowIcon } from "@/components/ui/arrow-icon";
+import type { HomeCopy } from "@/lib/home-copy";
 
 type HeroSectionProps = {
-  copy: SiteCopy["hero"];
+  copy: HomeCopy["hero"];
 };
 
 export function HeroSection({ copy }: HeroSectionProps) {
   return (
-    <section className="section-fade relative isolate overflow-hidden border-b border-border bg-surface pb-14 pt-6 md:pb-28 md:pt-12">
-      <div className="absolute inset-0 z-0">
+    <section className="section-fade relative isolate overflow-hidden bg-forest pb-20 pt-16 text-white md:pb-24 md:pt-20">
+      <div className="glow-orb -right-24 top-10 bg-gold/30" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10">
         <Image
           src={assetPath("/images/hero-justice-balance-bg.jpg")}
           alt=""
           fill
           priority
           sizes="100vw"
-          className="object-cover opacity-95"
-          style={{
-            objectPosition: "34% 18%",
-            maskImage:
-              "linear-gradient(90deg, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.58) 44%, rgba(0,0,0,0.22) 100%)",
-            WebkitMaskImage:
-              "linear-gradient(90deg, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.58) 44%, rgba(0,0,0,0.22) 100%)",
-          }}
+          className="-scale-x-100 object-cover opacity-90"
+          style={{ objectPosition: "30% 22%" }}
         />
-        <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(248,246,241,0.16)_0%,rgba(248,246,241,0.42)_42%,rgba(248,246,241,0.78)_100%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(248,246,241,0.04)_0%,rgba(207,178,125,0.06)_68%,rgba(242,239,232,0.58)_100%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_38%_20%,rgba(185,147,79,0.14),transparent_34%)]" />
+        <div className="absolute inset-0 bg-forest/55 mix-blend-multiply" />
+        <div className="absolute inset-0 bg-[linear-gradient(90deg,var(--color-forest)_0%,color-mix(in_srgb,var(--color-forest)_92%,transparent)_38%,color-mix(in_srgb,var(--color-forest)_45%,transparent)_70%,color-mix(in_srgb,var(--color-forest)_25%,transparent)_100%)]" />
+        <div className="absolute inset-0 bg-forest/50 md:hidden" />
+        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-forest to-transparent" />
       </div>
-      <Container className="relative z-10 flex min-h-[540px] flex-col justify-center gap-9 md:translate-x-8 lg:translate-x-12">
-        <div className="relative grid gap-8 md:grid-cols-2 md:items-center md:gap-14">
-          <div className="hidden md:absolute md:bottom-0 md:left-1/2 md:top-0 md:block md:w-px md:-translate-x-1/2 md:bg-gradient-to-b md:from-transparent md:via-black/60 md:to-transparent" />
-
-          <div className="md:pr-10">
-            <h1 className="max-w-3xl font-serif text-4xl leading-tight text-foreground md:ml-auto md:text-right md:text-6xl">
-              {copy.title}
-            </h1>
+      <Container className="relative grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
+        <div className="flex flex-col gap-7">
+          <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-gold-soft">
+            {copy.eyebrow}
+          </p>
+          <h1 className="font-serif text-[2.6rem] font-medium leading-[1.05] tracking-[-0.02em] md:text-[4rem]">
+            {copy.titleStart}
+            <em className="text-gold-soft">{copy.titleAccent}</em>
+            {copy.titleEnd}
+          </h1>
+          <p className="max-w-xl text-lg leading-8 text-white/84">{copy.body}</p>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="#uslugi"
+              className="inline-flex items-center gap-2 rounded-full bg-gold-soft px-6 py-4 font-bold text-forest-deep transition hover:bg-white"
+            >
+              {copy.individualCta} <ArrowIcon />
+            </a>
+            <a
+              href="#firmy"
+              className="inline-flex items-center gap-2 rounded-full border-[1.5px] border-white/50 px-6 py-4 font-bold text-white transition hover:border-gold-soft hover:text-gold-soft"
+            >
+              {copy.businessCta} <ArrowIcon />
+            </a>
           </div>
-
-          <div className="md:pl-10">
-            <p className="max-w-xl text-[1.25rem] leading-9 text-foreground [text-shadow:0_1px_18px_rgba(248,246,241,0.9)] md:text-[1.375rem] md:leading-10">
-              {copy.body}
-            </p>
-          </div>
+          <dl className="flex flex-wrap gap-x-10 gap-y-4 border-t border-white/15 pt-5 text-sm text-white/78">
+            {copy.stats.map((stat) => (
+              <div key={stat.label}>
+                <dt className="sr-only">{stat.label}</dt>
+                <dd>
+                  <span className="block font-serif text-3xl text-white">
+                    {stat.value}
+                  </span>
+                  {stat.label}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
 
-        <div className="flex justify-center">
-          <a
-            href="#proces"
-            className="rounded-full bg-forest px-10 py-4 text-base font-semibold text-white shadow-[0_18px_45px_-30px_rgba(12,52,39,0.8)] transition hover:bg-gold hover:text-black md:px-12"
-          >
-            {copy.selectPath}
-          </a>
-        </div>
       </Container>
     </section>
   );

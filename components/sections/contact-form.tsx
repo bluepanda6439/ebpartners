@@ -3,6 +3,7 @@
 import { FormEvent, useState } from "react";
 
 import { contactEmail } from "@/lib/contact-data";
+import type { HomeCopy } from "@/lib/home-copy";
 import type { SiteCopy } from "@/lib/i18n";
 
 type FormState = {
@@ -12,6 +13,8 @@ type FormState = {
   message: string;
 };
 
+type FieldKey = "name" | "email" | "message";
+
 const defaultState: FormState = {
   name: "",
   phone: "",
@@ -19,28 +22,37 @@ const defaultState: FormState = {
   message: "",
 };
 
+/**
+ * Adres usługi formularzy (np. Formspree: https://formspree.io/f/xxxx).
+ * Bez niego formularz otwiera program pocztowy i nie udaje sukcesu.
+ */
+const formEndpoint = process.env.NEXT_PUBLIC_FORM_ENDPOINT ?? "";
+
+type Status = "idle" | "sending" | "sent" | "error" | "mailto";
+
 type ContactFormProps = {
   copy: SiteCopy["contact"]["form"];
+  status: HomeCopy["form"];
 };
 
-export function ContactForm({ copy }: ContactFormProps) {
+const inputClass =
+  "mt-2 w-full rounded-2xl border bg-white px-4 py-3 text-foreground outline-none transition focus:border-forest focus:ring-4 focus:ring-forest/10";
+
+export function ContactForm({ copy, status: statusCopy }: ContactFormProps) {
   const [form, setForm] = useState<FormState>(defaultState);
-  const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState("");
+  const [invalid, setInvalid] = useState<FieldKey[]>([]);
+  const [status, setStatus] = useState<Status>("idle");
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
+  const fieldClass = (key: FieldKey) =>
+    `${inputClass} ${invalid.includes(key) ? "border-red-600" : "border-border"}`;
 
-    if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
-      setError(copy.requiredError);
-      return;
-    }
+  function update(key: keyof FormState, value: string) {
+    setForm((prev) => ({ ...prev, [key]: value }));
+    setInvalid((prev) => prev.filter((item) => item !== key));
+  }
 
-    setError("");
-    setSubmitted(true);
-
-    const subject = copy.subject;
-    const body = [
+  function buildBody() {
+    return [
       `${copy.bodyName}: ${form.name}`,
       `${copy.bodyEmail}: ${form.email}`,
       `${copy.bodyPhone}: ${form.phone || copy.bodyPhoneEmpty}`,
@@ -48,27 +60,64 @@ export function ContactForm({ copy }: ContactFormProps) {
       `${copy.bodyMessage}:`,
       form.message,
     ].join("\n");
+  }
 
-    window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`;
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
 
-    setForm(defaultState);
+    const missing = (["name", "email", "message"] as FieldKey[]).filter(
+      (key) => !form[key].trim(),
+    );
+    if (missing.length > 0) {
+      setInvalid(missing);
+      setStatus("idle");
+      return;
+    }
+
+    if (!formEndpoint) {
+      setStatus("mailto");
+      window.location.href = `mailto:${contactEmail}?subject=${encodeURIComponent(
+        copy.subject,
+      )}&body=${encodeURIComponent(buildBody())}`;
+      return;
+    }
+
+    setStatus("sending");
+    try {
+      const response = await fetch(formEndpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: form.name,
+          email: form.email,
+          phone: form.phone,
+          message: form.message,
+          _subject: copy.subject,
+        }),
+      });
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+      setStatus("sent");
+      setForm(defaultState);
+    } catch {
+      setStatus("error");
+    }
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5">
+    <form onSubmit={handleSubmit} noValidate className="space-y-5">
       <div className="grid gap-4 md:grid-cols-2">
         <label className="text-sm font-medium text-muted">
           {copy.name}
           <input
             type="text"
             value={form.name}
-            onChange={(event) =>
-              setForm((prev) => ({ ...prev, name: event.target.value }))
-            }
+            onChange={(event) => update("name", event.target.value)}
             autoComplete="name"
-            className="mt-2 w-full rounded-2xl border border-border bg-white px-4 py-3 text-foreground outline-none transition focus:border-forest focus:ring-4 focus:ring-forest/10"
+            required
+            aria-invalid={invalid.includes("name")}
+            className={fieldClass("name")}
           />
         </label>
         <label className="text-sm font-medium text-muted">
@@ -76,55 +125,62 @@ export function ContactForm({ copy }: ContactFormProps) {
           <input
             type="tel"
             value={form.phone}
-            onChange={(event) =>
-              setForm((prev) => ({ ...prev, phone: event.target.value }))
-            }
+            onChange={(event) => update("phone", event.target.value)}
             autoComplete="tel"
-            className="mt-2 w-full rounded-2xl border border-border bg-white px-4 py-3 text-foreground outline-none transition focus:border-forest focus:ring-4 focus:ring-forest/10"
+            className={`${inputClass} border-border`}
           />
         </label>
       </div>
 
-      <label className="text-sm font-medium text-muted">
+      <label className="block text-sm font-medium text-muted">
         {copy.email}
         <input
           type="email"
           value={form.email}
-          onChange={(event) =>
-            setForm((prev) => ({ ...prev, email: event.target.value }))
-          }
+          onChange={(event) => update("email", event.target.value)}
           autoComplete="email"
-          className="mt-2 w-full rounded-2xl border border-border bg-white px-4 py-3 text-foreground outline-none transition focus:border-forest focus:ring-4 focus:ring-forest/10"
+          required
+          aria-invalid={invalid.includes("email")}
+          className={fieldClass("email")}
         />
       </label>
 
-      <label className="text-sm font-medium text-muted">
+      <label className="block text-sm font-medium text-muted">
         {copy.message}
         <textarea
           value={form.message}
-          onChange={(event) =>
-            setForm((prev) => ({ ...prev, message: event.target.value }))
-          }
+          onChange={(event) => update("message", event.target.value)}
           rows={6}
-          className="mt-2 w-full resize-none rounded-2xl border border-border bg-white px-4 py-3 text-foreground outline-none transition focus:border-forest focus:ring-4 focus:ring-forest/10"
+          required
+          aria-invalid={invalid.includes("message")}
+          className={`${fieldClass("message")} resize-none`}
           placeholder={copy.placeholder}
         />
       </label>
 
-      {error ? <p className="text-sm text-red-700">{error}</p> : null}
-      {submitted ? (
-        <p className="text-sm text-green-700">
-          {copy.success}
-        </p>
-      ) : null}
+      <div aria-live="polite" className="text-sm leading-6">
+        {invalid.length > 0 ? <p className="text-red-700">{copy.requiredError}</p> : null}
+        {status === "sent" ? <p className="text-green-800">{statusCopy.sent}</p> : null}
+        {status === "error" ? <p className="text-red-700">{statusCopy.sendError}</p> : null}
+        {status === "mailto" ? (
+          <p className="text-muted">
+            {statusCopy.mailFallback}{" "}
+            <a href={`mailto:${contactEmail}`} className="font-semibold text-forest underline">
+              {contactEmail}
+            </a>
+          </p>
+        ) : null}
+      </div>
 
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <button
           type="submit"
-          className="w-full rounded-full bg-forest px-7 py-4 text-sm font-semibold text-white shadow-[0_18px_45px_-28px_rgba(12,52,39,0.9)] transition hover:bg-gold hover:text-black sm:w-auto"
+          disabled={status === "sending"}
+          className="w-full rounded-full bg-forest px-7 py-4 text-sm font-semibold text-white shadow-[0_18px_45px_-28px_rgba(12,52,39,0.9)] transition hover:bg-gold hover:text-black disabled:opacity-60 sm:w-auto"
         >
-          {copy.send}
+          {status === "sending" ? statusCopy.sending : copy.send}
         </button>
+        <p className="text-xs text-muted">{statusCopy.privacy}</p>
       </div>
     </form>
   );

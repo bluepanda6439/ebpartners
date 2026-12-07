@@ -9,13 +9,16 @@ import {
   contactLocation,
   contactPhones,
 } from "@/lib/contact-data";
+import type { HomeCopy } from "@/lib/home-copy";
 import type { SiteCopy } from "@/lib/i18n";
 
 type FinalCtaSectionProps = {
   copy: SiteCopy["contact"];
+  formStatus: HomeCopy["form"];
+  waGreeting: string;
 };
 
-export function FinalCtaSection({ copy }: FinalCtaSectionProps) {
+export function FinalCtaSection({ copy, formStatus, waGreeting }: FinalCtaSectionProps) {
   return (
     <section
       id="kontakt"
@@ -65,17 +68,14 @@ export function FinalCtaSection({ copy }: FinalCtaSectionProps) {
               </a>
 
               <div className="divide-y divide-white/10">
-                {contactPhones.map((contact) => (
+                {contactPhones.slice(0, 1).map((contact) => (
                   <div
                     key={contact.phone}
                     className="grid gap-3 py-5 first:pt-5 last:pb-0 sm:grid-cols-[1fr_auto] sm:items-center"
                   >
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-soft">
-                        {contact.label}
-                      </p>
-                      <p className="mt-2 font-serif text-xl text-white">
-                        {contact.name}
+                        {copy.phoneLabel}
                       </p>
                     </div>
                     <div className="flex flex-col items-start gap-2 sm:items-end">
@@ -86,10 +86,10 @@ export function FinalCtaSection({ copy }: FinalCtaSectionProps) {
                         {contact.phone}
                       </a>
                       <a
-                        href={contact.whatsappHref}
+                        href={`${contact.whatsappHref}?text=${encodeURIComponent(waGreeting)}`}
                         target="_blank"
                         rel="noreferrer"
-                        aria-label={`WhatsApp — ${contact.name}`}
+                        aria-label={`WhatsApp — ${contact.phone}`}
                         className="inline-flex items-center gap-2.5 rounded-full border border-gold/35 px-4 py-2 text-sm font-semibold text-gold-soft transition hover:bg-gold hover:text-black"
                       >
                         <WhatsAppIcon className="size-5" />
@@ -122,7 +122,7 @@ export function FinalCtaSection({ copy }: FinalCtaSectionProps) {
           </div>
 
           <div className="flex rounded-[2rem] border border-gold/22 bg-[linear-gradient(180deg,#fffdf8_0%,#f5f0e6_100%)] p-5 text-foreground shadow-[0_30px_95px_-52px_rgba(0,0,0,0.98)] md:p-7">
-            <ContactForm copy={copy.form} />
+            <ContactForm copy={copy.form} status={formStatus} />
           </div>
         </div>
       </Container>
