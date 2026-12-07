@@ -66,7 +66,6 @@ export type HomeCopy = {
     all: string;
     read: string;
     minutes: string;
-    postsLanguage: string;
   };
   form: {
     sending: string;
@@ -164,7 +163,6 @@ const en: HomeCopy = {
     all: "All posts",
     read: "Read",
     minutes: "min read",
-    postsLanguage: "Posts are in Polish",
   },
   form: {
     sending: "Sending…",
@@ -262,7 +260,6 @@ const pl: HomeCopy = {
     all: "Wszystkie wpisy",
     read: "Czytaj",
     minutes: "min czytania",
-    postsLanguage: "Wpisy są po polsku",
   },
   form: {
     sending: "Wysyłanie…",
@@ -360,7 +357,6 @@ const uk: HomeCopy = {
     all: "Усі дописи",
     read: "Читати",
     minutes: "хв читання",
-    postsLanguage: "Дописи польською мовою",
   },
   form: {
     sending: "Надсилання…",
@@ -458,7 +454,6 @@ const ru: HomeCopy = {
     all: "Все записи",
     read: "Читать",
     minutes: "мин чтения",
-    postsLanguage: "Записи на польском языке",
   },
   form: {
     sending: "Отправка…",
@@ -556,7 +551,6 @@ const es: HomeCopy = {
     all: "Todas las entradas",
     read: "Leer",
     minutes: "min de lectura",
-    postsLanguage: "Las entradas están en polaco",
   },
   form: {
     sending: "Enviando…",
@@ -654,7 +648,6 @@ const sn: HomeCopy = {
     all: "Nyaya dzose",
     read: "Verenga",
     minutes: "min yekuverenga",
-    postsLanguage: "Nyaya dziri muchiPolish",
   },
   form: {
     sending: "Kutumira…",
@@ -752,7 +745,6 @@ const tr: HomeCopy = {
     all: "Tüm yazılar",
     read: "Oku",
     minutes: "dk okuma",
-    postsLanguage: "Yazılar Lehçedir",
   },
   form: {
     sending: "Gönderiliyor…",
