@@ -75,10 +75,7 @@ export function FinalCtaSection({ copy, formStatus, waGreeting }: FinalCtaSectio
                   >
                     <div>
                       <p className="text-xs font-semibold uppercase tracking-[0.22em] text-gold-soft">
-                        {contact.label}
-                      </p>
-                      <p className="mt-2 font-serif text-xl text-white">
-                        {contact.name}
+                        {copy.phoneLabel}
                       </p>
                     </div>
                     <div className="flex flex-col items-start gap-2 sm:items-end">
@@ -92,7 +89,7 @@ export function FinalCtaSection({ copy, formStatus, waGreeting }: FinalCtaSectio
                         href={`${contact.whatsappHref}?text=${encodeURIComponent(waGreeting)}`}
                         target="_blank"
                         rel="noreferrer"
-                        aria-label={`WhatsApp — ${contact.name}`}
+                        aria-label={`WhatsApp — ${contact.phone}`}
                         className="inline-flex items-center gap-2.5 rounded-full border border-gold/35 px-4 py-2 text-sm font-semibold text-gold-soft transition hover:bg-gold hover:text-black"
                       >
                         <WhatsAppIcon className="size-5" />

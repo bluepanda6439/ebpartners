@@ -93,6 +93,7 @@ export type SiteCopy = {
         title: string;
         description: string;
         emailLabel: string;
+        phoneLabel: string;
         openMap: string;
         form: {
             name: string;
@@ -191,6 +192,7 @@ const en: SiteCopy = {
         title: "Tell us what you need to solve.",
         description: "Tell us which formality you need help with, the deadline stated by the office and which documents you already have.",
         emailLabel: "E-mail",
+        phoneLabel: "Contact number",
         openMap: "Open map",
         form: {
             name: "Name and surname *",
@@ -463,6 +465,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Powiedz nam, co trzeba rozwiązać.",
             description: "Prześlij informację o formalności, terminie wskazanym przez urząd i dokumentach, które już masz.",
             emailLabel: "E-mail",
+            phoneLabel: "Numer kontaktowy",
             openMap: "Otwórz mapę",
             form: {
                 name: "Imię i nazwisko *",
@@ -704,6 +707,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Розкажіть, що потрібно вирішити.",
             description: "Повідомте про формальність, строк, зазначений установою, та документи, які вже маєте.",
             emailLabel: "E-mail",
+            phoneLabel: "Контактний номер",
             openMap: "Відкрити мапу",
             form: {
                 name: "Ім'я та прізвище *",
@@ -945,6 +949,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Расскажите, что нужно решить.",
             description: "Сообщите о формальности, сроке, указанном учреждением, и документах, которые уже есть.",
             emailLabel: "E-mail",
+            phoneLabel: "Контактный номер",
             openMap: "Открыть карту",
             form: {
                 name: "Имя и фамилия *",
@@ -1186,6 +1191,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Cuéntanos qué necesitas resolver.",
             description: "Indícanos el trámite, el plazo señalado por la oficina y los documentos que ya tienes.",
             emailLabel: "E-mail",
+            phoneLabel: "Número de contacto",
             openMap: "Abrir mapa",
             form: {
                 name: "Nombre y apellidos *",
@@ -1427,6 +1433,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Tiudze zvaunoda kugadzirisa.",
             description: "Tiudzei basa rehofisi ramunoda, zuva rakatarwa nehofisi nemagwaro amuinawo.",
             emailLabel: "E-mail",
+            phoneLabel: "Nhamba yekufonera",
             openMap: "Vhura map",
             form: {
                 name: "Zita nesurname *",
@@ -1668,6 +1675,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
             title: "Çözmeniz gereken konuyu bize anlatın.",
             description: "İşlemi, kurumun belirttiği son tarihi ve elinizdeki belgeleri bize bildirin.",
             emailLabel: "E-mail",
+            phoneLabel: "İletişim numarası",
             openMap: "Haritayı aç",
             form: {
                 name: "Ad ve soyad *",

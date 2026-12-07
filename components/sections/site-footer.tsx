@@ -44,7 +44,7 @@ export function SiteFooter({
                 href={`${contact.whatsappHref}?text=${encodeURIComponent(waGreeting)}`}
                 target="_blank"
                 rel="noreferrer"
-                aria-label={`WhatsApp — ${contact.name}`}
+                aria-label={`WhatsApp — ${contact.phone}`}
                 className="inline-flex items-center gap-1.5 font-semibold text-gold-soft hover:text-white"
               >
                 <WhatsAppIcon className="size-4" />
