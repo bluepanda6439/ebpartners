@@ -5,7 +5,7 @@ import { useState } from "react";
 import { EbLogo } from "@/components/brand/logo";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { contactEmail, contactPhones } from "@/lib/contact-data";
-import type { BlogPostMeta } from "@/lib/blog-format";
+import { pickText, type BlogPostMeta } from "@/lib/blog-format";
 import type { HomeCopy } from "@/lib/home-copy";
 import type { Locale } from "@/lib/i18n";
 
@@ -50,7 +50,9 @@ export function SiteHeader({
               <span className="shrink-0 rounded-full bg-gold-soft px-2.5 py-0.5 text-[0.68rem] font-bold uppercase tracking-[0.12em] text-forest-deep">
                 {nav.newPost}
               </span>
-              <span className="truncate">{latestPost.title} →</span>
+              <span className="truncate" lang={pickText(latestPost, locale).locale}>
+                {pickText(latestPost, locale).title} →
+              </span>
             </Link>
           ) : (
             <span />
