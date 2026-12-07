@@ -66,15 +66,15 @@ export function SiteHeader({
         </div>
       </div>
       <header className="sticky top-0 z-50 border-b border-white/10 bg-forest/96 text-white backdrop-blur-md">
-        <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-2.5 md:gap-8 md:px-10 md:py-4">
-          <a href={homeHref || "#"} aria-label="E&B Partners" className="text-[16px] md:text-[22px]">
+        <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-2.5 md:gap-5 md:px-10 md:py-4">
+          <a href={homeHref || "#"} aria-label="E&B Partners" className="flex shrink-0 text-[16px] md:text-[22px]">
             <EbLogo markClassName="h-12 w-auto md:h-20" />
           </a>
           <nav
             id="main-menu"
             className={`${
               isMenuOpen ? "flex" : "hidden"
-            } absolute inset-x-0 top-full flex-col gap-1 border-b border-white/10 bg-forest px-5 pb-5 pt-2 text-base font-medium md:static md:flex md:flex-row md:flex-wrap md:items-center md:gap-x-6 md:gap-y-2 md:border-0 md:bg-transparent md:p-0 md:text-[15px]`}
+            } absolute inset-x-0 top-full flex-col gap-1 border-b border-white/10 bg-forest px-5 pb-5 pt-2 text-base font-medium md:static md:ml-auto md:flex md:flex-row md:flex-wrap md:items-center md:gap-x-6 md:gap-y-2 md:border-0 md:bg-transparent md:p-0 md:text-[15px]`}
           >
             {links.map((link) => (
               <a
