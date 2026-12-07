@@ -29,11 +29,11 @@ export const contactLocation = {
 export const socialLinks = [
   {
     label: "Facebook",
-    href: "#",
+    href: "", // brak adresu, link się nie wyświetla
   },
   {
     label: "Instagram",
-    href: "#",
+    href: "https://www.instagram.com/eb._.partners/",
   },
 ];
 

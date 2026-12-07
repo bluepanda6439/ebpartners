@@ -1,7 +1,7 @@
 import { EbLogo } from "@/components/brand/logo";
 import { Container } from "@/components/layout/container";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
-import { contactEmail, contactPhones } from "@/lib/contact-data";
+import { contactEmail, contactPhones, socialLinks } from "@/lib/contact-data";
 import type { HomeCopy } from "@/lib/home-copy";
 
 export function SiteFooter({
@@ -55,6 +55,26 @@ export function SiteFooter({
           <a href={`mailto:${contactEmail}`} className="hover:text-white">
             {contactEmail}
           </a>
+          {socialLinks
+            .filter((link) => link.href)
+            .map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 font-semibold text-gold-soft hover:text-white"
+              >
+                {link.label === "Instagram" ? (
+                  <svg aria-hidden="true" viewBox="0 0 24 24" className="size-4" fill="none" stroke="currentColor" strokeWidth="2">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                  </svg>
+                ) : null}
+                {link.label}
+              </a>
+            ))}
           <span>E&amp;B PARTNERS SP. Z O.O., Wrocław</span>
         </div>
       </Container>
