@@ -1,4 +1,5 @@
 import { Container } from "@/components/layout/container";
+import { whatsappLink } from "@/lib/contact-data";
 import type { HomeCopy, ServiceItem } from "@/lib/home-copy";
 
 function NewBadge({ label, dark = false }: { label: string; dark?: boolean }) {
@@ -13,14 +14,41 @@ function NewBadge({ label, dark = false }: { label: string; dark?: boolean }) {
   );
 }
 
+function AskLink({
+  label,
+  href,
+  dark = false,
+}: {
+  label: string;
+  href: string;
+  dark?: boolean;
+}) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className={`mt-auto inline-flex items-center gap-1.5 pt-2 text-sm font-bold transition ${
+        dark ? "text-gold-soft hover:text-white" : "text-forest hover:text-gold-ink"
+      }`}
+    >
+      {label} →
+    </a>
+  );
+}
+
 function ServiceCard({
   item,
   index,
   badge,
+  askLabel,
+  askHref,
 }: {
   item: ServiceItem;
   index: number;
   badge: string;
+  askLabel: string;
+  askHref: string;
 }) {
   return (
     <article className="reveal-on-scroll flex flex-col gap-3 rounded-2xl border border-border bg-surface p-6 transition duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_18px_52px_-36px_rgba(12,52,39,0.5)]">
@@ -34,11 +62,18 @@ function ServiceCard({
         {item.title}
       </h3>
       <p className="text-[15px] leading-7 text-muted">{item.description}</p>
+      <AskLink label={askLabel} href={askHref} />
     </article>
   );
 }
 
-export function ServicesSection({ copy }: { copy: HomeCopy["services"] }) {
+export function ServicesSection({
+  copy,
+  waPrefix,
+}: {
+  copy: HomeCopy["services"];
+  waPrefix: string;
+}) {
   return (
     <section id="uslugi" className="pb-10 pt-20 md:pt-28">
       <Container className="flex flex-col gap-10">
@@ -60,9 +95,12 @@ export function ServicesSection({ copy }: { copy: HomeCopy["services"] }) {
               item={item}
               index={index}
               badge={copy.newBadge}
+              askLabel={copy.askCta}
+              askHref={whatsappLink(`${waPrefix}${item.title}`)}
             />
           ))}
         </div>
+        <p className="max-w-3xl text-sm leading-6 text-muted">{copy.scopeNote}</p>
       </Container>
     </section>
   );
@@ -71,9 +109,13 @@ export function ServicesSection({ copy }: { copy: HomeCopy["services"] }) {
 export function BusinessSection({
   copy,
   badge,
+  askLabel,
+  waPrefix,
 }: {
   copy: HomeCopy["business"];
   badge: string;
+  askLabel: string;
+  waPrefix: string;
 }) {
   return (
     <section id="firmy" className="pb-20 pt-10 md:pb-28">
@@ -107,6 +149,11 @@ export function BusinessSection({
                 ) : null}
                 <h3 className="text-[1.05rem] font-bold">{item.title}</h3>
                 <p className="text-sm leading-6 text-white/75">{item.description}</p>
+                <AskLink
+                  label={askLabel}
+                  href={whatsappLink(`${waPrefix}${item.title}`)}
+                  dark
+                />
               </div>
             ))}
           </div>

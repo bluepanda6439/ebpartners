@@ -2,6 +2,7 @@
 
 import type { PropsWithChildren } from "react";
 
+import { MobileContactBar } from "@/components/layout/mobile-contact-bar";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/sections/site-footer";
 import type { BlogPostMeta } from "@/lib/blog-format";
@@ -18,7 +19,7 @@ export function BlogChrome({
   const home = getHomeCopy(locale);
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background pb-16 text-foreground md:pb-0">
       <SiteHeader
         nav={home.nav}
         languageLabel={getSiteCopy(locale).header.language}
@@ -29,7 +30,8 @@ export function BlogChrome({
         active="blog"
       />
       <main lang="pl">{children}</main>
-      <SiteFooter copy={home.footer} homeHref="/" />
+      <SiteFooter copy={home.footer} waGreeting={home.contactBar.waGreeting} />
+      <MobileContactBar copy={home.contactBar} />
     </div>
   );
 }

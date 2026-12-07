@@ -3,6 +3,7 @@
 import { startTransition, useState } from "react";
 
 import { BackToTop } from "@/components/layout/back-to-top";
+import { MobileContactBar } from "@/components/layout/mobile-contact-bar";
 import { SmoothAnchorScroll } from "@/components/layout/smooth-anchor-scroll";
 import { SiteHeader } from "@/components/layout/site-header";
 import { AboutSection } from "@/components/sections/about";
@@ -31,7 +32,7 @@ export function SiteShell({ posts }: { posts: BlogPostMeta[] }) {
   const latestPost = posts[0];
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-background pb-16 text-foreground md:pb-0">
       <SiteHeader
         nav={home.nav}
         languageLabel={copy.header.language}
@@ -41,10 +42,15 @@ export function SiteShell({ posts }: { posts: BlogPostMeta[] }) {
       />
       <main>
         <HeroSection copy={home.hero} latestPost={latestPost} />
-        <ServicesSection copy={home.services} />
-        <BusinessSection copy={home.business} badge={home.services.newBadge} />
+        <ServicesSection copy={home.services} waPrefix={home.contactBar.waAboutService} />
+        <BusinessSection
+          copy={home.business}
+          badge={home.services.newBadge}
+          askLabel={home.services.askCta}
+          waPrefix={home.contactBar.waAboutService}
+        />
         <StepsSection copy={home.steps} />
-        <BlogTeaserSection copy={home.blog} posts={posts} />
+        <BlogTeaserSection copy={home.blog} posts={posts} showLanguageNote={locale !== "pl"} />
         <TestimonialsSection locale={locale} />
         <AboutSection copy={copy.about} />
         <FaqSection
@@ -53,11 +59,16 @@ export function SiteShell({ posts }: { posts: BlogPostMeta[] }) {
           switchLabels={home.faqSwitch}
           onAudienceChange={(next) => startTransition(() => setFaqAudience(next))}
         />
-        <FinalCtaSection copy={copy.contact} />
+        <FinalCtaSection
+          copy={copy.contact}
+          formStatus={home.form}
+          waGreeting={home.contactBar.waGreeting}
+        />
       </main>
       <SmoothAnchorScroll />
       <BackToTop />
-      <SiteFooter copy={home.footer} />
+      <SiteFooter copy={home.footer} waGreeting={home.contactBar.waGreeting} />
+      <MobileContactBar copy={home.contactBar} />
     </div>
   );
 }

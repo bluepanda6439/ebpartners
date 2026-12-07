@@ -1,16 +1,17 @@
 import Link from "next/link";
 import { PostCard } from "@/components/blog/post-card";
 import { Container } from "@/components/layout/container";
-import { contactEmail } from "@/lib/contact-data";
 import type { BlogPostMeta } from "@/lib/blog-format";
 import type { HomeCopy } from "@/lib/home-copy";
 
 export function BlogTeaserSection({
   copy,
   posts,
+  showLanguageNote = false,
 }: {
   copy: HomeCopy["blog"];
   posts: BlogPostMeta[];
+  showLanguageNote?: boolean;
 }) {
   if (posts.length === 0) {
     return null;
@@ -27,6 +28,9 @@ export function BlogTeaserSection({
             <h2 className="font-serif text-4xl font-medium leading-tight md:text-5xl">
               {copy.title}
             </h2>
+            {showLanguageNote ? (
+              <p className="text-sm font-semibold text-muted">{copy.postsLanguage} (PL)</p>
+            ) : null}
           </div>
           <Link
             href="/blog/"
@@ -40,19 +44,7 @@ export function BlogTeaserSection({
             <PostCard key={post.slug} post={post} readLabel={copy.read} />
           ))}
         </div>
-        <div className="flex flex-wrap items-center justify-between gap-5 rounded-2xl bg-forest-soft px-7 py-6">
-          <div>
-            <p className="text-lg font-bold text-forest">{copy.newsletterTitle}</p>
-            <p className="text-sm text-[#3f4a45]">{copy.newsletterBody}</p>
-          </div>
-          <a
-            href={`mailto:${contactEmail}?subject=${encodeURIComponent(copy.newsletterSubject)}`}
-            className="rounded-full bg-forest px-6 py-3.5 font-bold text-white transition hover:bg-forest-deep"
-          >
-            {copy.newsletterCta}
-          </a>
-        </div>
-      </Container>
+</Container>
     </section>
   );
 }

@@ -10,7 +10,7 @@ import { formatPostDate, getPostMetas } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog | EB Partners",
   description:
-    "Zmiany w przepisach dla cudzoziemców i pracodawców w Polsce. Nowy wpis co tydzień.",
+    "Aktualności o zmianach w urzędach i procedurach dla cudzoziemców i pracodawców w Polsce.",
 };
 
 export default function BlogPage() {
@@ -25,11 +25,11 @@ export default function BlogPage() {
             Blog E&amp;B Partners
           </p>
           <h1 className="max-w-3xl font-serif text-4xl font-medium leading-[1.08] md:text-6xl">
-            Zmiany w przepisach dla cudzoziemców i pracodawców. Co tydzień.
+            Zmiany w urzędach i procedurach dla cudzoziemców i pracodawców.
           </h1>
           <p className="max-w-2xl text-lg leading-8 text-white/82">
-            Nowy wpis w każdy poniedziałek: co się zmieniło, kogo to dotyczy i
-            co zrobić.
+            Co się zmieniło, kogo to dotyczy i co przygotować. Krótko i ze
+            źródłami.
           </p>
         </Container>
       </section>

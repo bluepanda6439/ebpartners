@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { EbLogo } from "@/components/brand/logo";
 import { Container } from "@/components/layout/container";
 import { WhatsAppIcon } from "@/components/ui/whatsapp-icon";
@@ -7,10 +6,10 @@ import type { HomeCopy } from "@/lib/home-copy";
 
 export function SiteFooter({
   copy,
-  homeHref = "",
+  waGreeting,
 }: {
   copy: HomeCopy["footer"];
-  homeHref?: string;
+  waGreeting: string;
 }) {
   const heading =
     "text-xs font-bold uppercase tracking-[0.16em] text-gold-soft";
@@ -25,17 +24,13 @@ export function SiteFooter({
         <div className="flex flex-col gap-2">
           <p className={heading}>{copy.services}</p>
           {copy.serviceLinks.map((label) => (
-            <a key={label} href={`${homeHref}#uslugi`} className="hover:text-white">
-              {label}
-            </a>
+            <span key={label}>{label}</span>
           ))}
         </div>
         <div className="flex flex-col gap-2">
           <p className={heading}>{copy.blog}</p>
           {copy.blogLinks.map((label) => (
-            <Link key={label} href="/blog/" className="hover:text-white">
-              {label}
-            </Link>
+            <span key={label}>{label}</span>
           ))}
         </div>
         <div className="flex flex-col gap-2">
@@ -46,7 +41,7 @@ export function SiteFooter({
                 {contact.phone}
               </a>
               <a
-                href={contact.whatsappHref}
+                href={`${contact.whatsappHref}?text=${encodeURIComponent(waGreeting)}`}
                 target="_blank"
                 rel="noreferrer"
                 aria-label={`WhatsApp — ${contact.name}`}

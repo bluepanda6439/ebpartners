@@ -35,3 +35,9 @@ export const socialLinks = [
     href: "#",
   },
 ];
+
+/** Link do WhatsApp z gotowym początkiem wiadomości (domyślnie główny numer). */
+export function whatsappLink(text: string, contactIndex = 0) {
+  const base = contactPhones[contactIndex]?.whatsappHref ?? contactPhones[0].whatsappHref;
+  return `${base}?text=${encodeURIComponent(text)}`;
+}

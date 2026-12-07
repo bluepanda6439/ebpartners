@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import { EbLogo } from "@/components/brand/logo";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { contactEmail, contactPhones } from "@/lib/contact-data";
@@ -28,6 +29,7 @@ export function SiteHeader({
   homeHref = "",
   active,
 }: SiteHeaderProps) {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const links = [
     { href: `${homeHref}#uslugi`, label: nav.services },
     { href: `${homeHref}#firmy`, label: nav.business },
@@ -38,7 +40,7 @@ export function SiteHeader({
 
   return (
     <>
-      <div className="bg-forest-deep text-sm text-white/85">
+      <div className="hidden bg-forest-deep text-sm text-white/85 md:block">
         <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-6 py-2.5 md:px-10">
           {latestPost ? (
             <Link
@@ -63,17 +65,23 @@ export function SiteHeader({
           </span>
         </div>
       </div>
-      <header className="z-50 md:sticky md:top-0 border-b border-white/10 bg-forest/96 text-white backdrop-blur-md">
-        <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-x-8 gap-y-3 px-6 py-4 md:px-10">
-          <a href={homeHref || "#"} aria-label="E&B Partners" className="text-[16px] md:text-[18px]">
-            <EbLogo markClassName="h-13 w-auto md:h-16" />
+      <header className="sticky top-0 z-50 border-b border-white/10 bg-forest/96 text-white backdrop-blur-md">
+        <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-2.5 md:gap-8 md:px-10 md:py-4">
+          <a href={homeHref || "#"} aria-label="E&B Partners" className="text-[14px] md:text-[18px]">
+            <EbLogo markClassName="h-10 w-auto md:h-16" />
           </a>
-          <nav className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[15px] font-medium">
+          <nav
+            id="main-menu"
+            className={`${
+              isMenuOpen ? "flex" : "hidden"
+            } absolute inset-x-0 top-full flex-col gap-1 border-b border-white/10 bg-forest px-5 pb-5 pt-2 text-base font-medium md:static md:flex md:flex-row md:flex-wrap md:items-center md:gap-x-6 md:gap-y-2 md:border-0 md:bg-transparent md:p-0 md:text-[15px]`}
+          >
             {links.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className={`border-b-2 py-1 transition hover:text-gold-soft ${
+                onClick={() => setIsMenuOpen(false)}
+                className={`border-b-2 py-2 transition hover:text-gold-soft md:py-1 ${
                   link.isActive
                     ? "border-gold-soft text-white"
                     : "border-transparent text-white/80"
@@ -84,16 +92,31 @@ export function SiteHeader({
             ))}
             <a
               href={`${homeHref}#kontakt`}
-              className="rounded-full bg-gold-soft px-5 py-2.5 font-bold text-forest-deep transition hover:bg-white"
+              onClick={() => setIsMenuOpen(false)}
+              className="mt-2 self-start rounded-full bg-gold-soft px-5 py-2.5 font-bold text-forest-deep transition hover:bg-white md:mt-0"
             >
               {nav.cta}
             </a>
+          </nav>
+          <div className="flex items-center gap-2">
             <LanguageSwitcher
               locale={locale}
               label={languageLabel}
               onLocaleChange={onLocaleChange}
             />
-          </nav>
+            <button
+              type="button"
+              aria-expanded={isMenuOpen}
+              aria-controls="main-menu"
+              aria-label={isMenuOpen ? nav.closeMenu : nav.menu}
+              onClick={() => setIsMenuOpen((open) => !open)}
+              className="inline-flex size-10 items-center justify-center rounded-full border border-white/20 md:hidden"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                {isMenuOpen ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+              </svg>
+            </button>
+          </div>
         </div>
       </header>
     </>

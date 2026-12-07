@@ -9,13 +9,16 @@ import {
   contactLocation,
   contactPhones,
 } from "@/lib/contact-data";
+import type { HomeCopy } from "@/lib/home-copy";
 import type { SiteCopy } from "@/lib/i18n";
 
 type FinalCtaSectionProps = {
   copy: SiteCopy["contact"];
+  formStatus: HomeCopy["form"];
+  waGreeting: string;
 };
 
-export function FinalCtaSection({ copy }: FinalCtaSectionProps) {
+export function FinalCtaSection({ copy, formStatus, waGreeting }: FinalCtaSectionProps) {
   return (
     <section
       id="kontakt"
@@ -86,7 +89,7 @@ export function FinalCtaSection({ copy }: FinalCtaSectionProps) {
                         {contact.phone}
                       </a>
                       <a
-                        href={contact.whatsappHref}
+                        href={`${contact.whatsappHref}?text=${encodeURIComponent(waGreeting)}`}
                         target="_blank"
                         rel="noreferrer"
                         aria-label={`WhatsApp — ${contact.name}`}
@@ -122,7 +125,7 @@ export function FinalCtaSection({ copy }: FinalCtaSectionProps) {
           </div>
 
           <div className="flex rounded-[2rem] border border-gold/22 bg-[linear-gradient(180deg,#fffdf8_0%,#f5f0e6_100%)] p-5 text-foreground shadow-[0_30px_95px_-52px_rgba(0,0,0,0.98)] md:p-7">
-            <ContactForm copy={copy.form} />
+            <ContactForm copy={copy.form} status={formStatus} />
           </div>
         </div>
       </Container>

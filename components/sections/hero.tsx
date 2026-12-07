@@ -53,7 +53,7 @@ export function HeroSection({ copy, latestPost }: HeroSectionProps) {
           </dl>
         </div>
 
-        <div className="flex flex-col gap-4">
+        <div className="hidden flex-col gap-4 lg:flex">
           {latestPost ? (
             <Link
               href={`/blog/${latestPost.slug}/`}
@@ -76,20 +76,6 @@ export function HeroSection({ copy, latestPost }: HeroSectionProps) {
               </span>
             </Link>
           ) : null}
-          <figure className="flex items-center gap-4 rounded-2xl border border-white/14 bg-white/6 px-6 py-5">
-            <span
-              aria-hidden="true"
-              className="flex size-11 shrink-0 items-center justify-center rounded-full bg-gold-soft font-serif text-2xl text-forest-deep"
-            >
-              “
-            </span>
-            <blockquote className="text-[15px] leading-6 text-white/88">
-              {copy.quote}{" "}
-              <figcaption className="inline text-gold-soft">
-                {copy.quoteSource}
-              </figcaption>
-            </blockquote>
-          </figure>
         </div>
       </Container>
     </section>
