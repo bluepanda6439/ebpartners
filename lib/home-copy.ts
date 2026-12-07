@@ -107,12 +107,12 @@ const en: HomeCopy = {
     intro: "Every case starts with a checklist. You always know what is ready, what is missing and what comes next.",
     newBadge: "New",
     items: [
-      { title: "Temporary residence", description: "Work, studies, family reunification, business. We collect documents according to the office checklist." },
-      { title: "Permanent residence and EU long-term resident", description: "We organize documents confirming your period of stay, income and insurance." },
-      { title: "Online applications in the MOS system", description: "We help you set up an account, fill in the electronic application and attach scanned documents.", isNew: true },
+      { title: "Temporary residence documents", description: "Work, studies, family reunification, business. We collect documents according to the office checklist." },
+      { title: "Permanent residence and EU long-term resident documents", description: "We organize documents confirming your period of stay, income and insurance." },
+      { title: "Online applications in the MOS system", description: "We help you set up an account, enter your data into the electronic application and attach scanned documents.", isNew: true },
       { title: "Responding to an office request", description: "We collect the missing attachments listed in the request, within the deadline set by the office." },
       { title: "Getting started in Poland", description: "PESEL, address registration, Trusted Profile, tax ID, bank account. Everything you need in the first weeks.", isNew: true },
-      { title: "Polish citizenship", description: "Collecting documents for recognition as a Polish citizen, together with sworn translators.", isNew: true },
+      { title: "Polish citizenship documents", description: "Collecting documents for recognition as a Polish citizen, together with sworn translators.", isNew: true },
     ],
   },
   business: {
@@ -121,7 +121,7 @@ const en: HomeCopy = {
     body: "Ongoing cooperation, one point of contact and a deadline calendar that reminds you about expiring documents before they become a problem.",
     cta: "Ask about B2B cooperation",
     items: [
-      { title: "Work permits and notifications", description: "Documents for work permits, declarations and mandatory notifications to the labour office." },
+      { title: "Work permit and notification paperwork", description: "Documents for work permits, declarations and mandatory notifications to the labour office." },
       { title: "Document expiry calendar", description: "We track when your employees’ permits and residence cards expire and remind you in advance.", isNew: true },
       { title: "Onboarding employees from abroad", description: "From residence documents to PESEL and address registration. One contact for your HR team.", isNew: true },
       { title: "Ongoing administrative support", description: "A plan matched to the number of employees. Fixed schedule and a monthly report." },
@@ -194,12 +194,12 @@ const pl: HomeCopy = {
     intro: "Każda sprawa zaczyna się od listy kontrolnej. Wiesz, co jest gotowe, czego brakuje i jaki jest następny krok.",
     newBadge: "Nowość",
     items: [
-      { title: "Pobyt czasowy", description: "Praca, studia, łączenie z rodziną, działalność gospodarcza. Kompletujemy dokumenty według wykazu urzędu." },
-      { title: "Pobyt stały i rezydent długoterminowy UE", description: "Porządkujemy dokumentację potwierdzającą okres pobytu, dochody i ubezpieczenie." },
-      { title: "Wnioski online w systemie MOS", description: "Pomagamy założyć konto, wypełnić wniosek elektroniczny i dołączyć skany załączników.", isNew: true },
+      { title: "Dokumenty do pobytu czasowego", description: "Praca, studia, łączenie z rodziną, działalność gospodarcza. Kompletujemy dokumenty według wykazu urzędu." },
+      { title: "Dokumenty do pobytu stałego i rezydenta długoterminowego UE", description: "Porządkujemy dokumentację potwierdzającą okres pobytu, dochody i ubezpieczenie." },
+      { title: "Wnioski online w systemie MOS", description: "Pomagamy założyć konto, wprowadzić Twoje dane do wniosku elektronicznego i dołączyć skany załączników.", isNew: true },
       { title: "Odpowiedź na wezwanie urzędu", description: "Kompletujemy brakujące załączniki wskazane w wezwaniu, w terminie podanym przez urząd." },
       { title: "Start w Polsce", description: "PESEL, meldunek, Profil Zaufany, NIP, konto w banku. Wszystko, czego potrzeba w pierwszych tygodniach.", isNew: true },
-      { title: "Obywatelstwo polskie", description: "Kompletowanie dokumentów do uznania za obywatela polskiego, we współpracy z tłumaczami przysięgłymi.", isNew: true },
+      { title: "Dokumenty do obywatelstwa polskiego", description: "Kompletowanie dokumentów do uznania za obywatela polskiego, we współpracy z tłumaczami przysięgłymi.", isNew: true },
     ],
   },
   business: {
@@ -208,7 +208,7 @@ const pl: HomeCopy = {
     body: "Stała współpraca, jeden opiekun i kalendarz terminów, który przypomina o wygasających dokumentach, zanim stanie się to problemem.",
     cta: "Zapytaj o współpracę B2B",
     items: [
-      { title: "Zezwolenia na pracę i powiadomienia", description: "Dokumentacja do zezwoleń, oświadczeń i obowiązkowych powiadomień urzędu pracy." },
+      { title: "Dokumentacja zezwoleń na pracę i powiadomień", description: "Dokumentacja do zezwoleń, oświadczeń i obowiązkowych powiadomień urzędu pracy." },
       { title: "Kalendarz ważności dokumentów", description: "Pilnujemy terminów wygasania zezwoleń i kart pobytu Twoich pracowników. Przypominamy z wyprzedzeniem.", isNew: true },
       { title: "Onboarding pracownika z zagranicy", description: "Od dokumentów pobytowych po PESEL i meldunek. Jeden kontakt dla działu HR.", isNew: true },
       { title: "Stała obsługa administracyjna", description: "Zakres dopasowany do liczby pracowników. Stałe terminy i raport miesięczny." },
