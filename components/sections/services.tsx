@@ -100,7 +100,6 @@ export function ServicesSection({
             />
           ))}
         </div>
-        <p className="max-w-3xl text-sm leading-6 text-muted">{copy.scopeNote}</p>
       </Container>
     </section>
   );

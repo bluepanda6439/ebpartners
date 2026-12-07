@@ -59,7 +59,7 @@ export function SiteFooter({
         </div>
       </Container>
       <Container className="mt-10 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs leading-5">
-        <p className="max-w-3xl text-white/60">{copy.scopeNote}</p>
+        <p className="text-white/60">{copy.scopeNote}</p>
         <p>© {new Date().getFullYear()} E&amp;B PARTNERS SP. Z O.O.</p>
       </Container>
     </footer>
