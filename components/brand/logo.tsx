@@ -18,7 +18,11 @@ export const brandGold = "#D4A94A";
  * tego pliku), żeby wektor był zgodny z logo na wizytówkach i teczkach.
  */
 function MarkShapes({ letters, gold }: Required<MarkColors>) {
-  const clipId = `eb-shield-${useId().replace(/:/g, "")}`;
+  const id = useId().replace(/:/g, "");
+  const clipId = `eb-shield-${id}`;
+  const maskId = `eb-globe-${id}`;
+  const bPath =
+    "M616,612.5 H759 A97,97 0 0 1 759,806.5 H771 A102,102 0 0 1 771,1010.5 H636.5 V657 M653,806.5 H759";
 
   return (
     <>
@@ -26,37 +30,43 @@ function MarkShapes({ letters, gold }: Required<MarkColors>) {
         <clipPath id={clipId} clipPathUnits="userSpaceOnUse">
           <path d="M0,0 H653 V600 H614 V1200 H0 Z" />
         </clipPath>
+        {/* linie globusa kończą się ok. 22 px od litery B, pod skosem jak w oryginale */}
+        <mask id={maskId} maskUnits="userSpaceOnUse" x="0" y="0" width="1300" height="1300">
+          <rect width="1300" height="1300" fill="#fff" />
+          <path d={bPath} fill="none" stroke="#000" strokeWidth="78" />
+        </mask>
       </defs>
+
       {/* tarcza: ukośna góra, pion po lewej, łuk do dołu */}
       <path
         d="M690,225 L297,367.6 V690 C297,880 430,990 650,1078"
         fill="none"
         stroke={gold}
         strokeWidth="25"
-        strokeLinejoin="miter"
         strokeMiterlimit="8"
         clipPath={`url(#${clipId})`}
       />
-      <path d="M618,265 L653,252.3 V265 Z" fill={gold} />
+      <path d="M600,268 L653,240 V265 H600 Z" fill={gold} />
 
       {/* globus */}
-      <g fill="none" stroke={gold} strokeWidth="10">
-        <path d="M655,273 A358,390 0 0 1 887.6,987" />
-        <path d="M655,264 A304.5,399.1 0 0 1 913,907" />
-        <path d="M655,251.8 A209.2,353.5 0 0 1 818,585" />
-      </g>
-      <g stroke={gold} strokeWidth="9">
-        <path d="M672,430.5 H987" />
-        <path d="M880,646 H1054" />
-        <path d="M898,843 H1013" />
+      <g mask={`url(#${maskId})`}>
+        <g fill="none" stroke={gold} strokeWidth="10">
+          <path d="M653,258 C868.5,255.3 1057.8,445.1 1049.5,660 C1050.4,784.9 990.4,905.6 895,985 L883,995" />
+          <path d="M653,260 C837.5,260.9 963.5,449.2 969.5,620 C977.1,718.6 953.7,817.4 911,906 L893.6,942" />
+          <path d="M653,262 C784,296.2 810.7,469.8 818,585 L819.9,615" />
+        </g>
+        <g fill={gold}>
+          <path d="M672,426 H984 L990,436 H672 Z" />
+          <path d="M850,642 H1054 V651 H850 Z" />
+          <path d="M860,839 H1015 L1011,848 H860 Z" />
+        </g>
       </g>
 
       {/* litery: I, E, B */}
-      <g fill="none" stroke={letters} strokeWidth="34" strokeLinejoin="miter">
+      <g fill="none" stroke={letters} strokeWidth="34">
         <path d="M636.5,266 V571" />
         <path d="M578,439.5 H393 V763 A43,43 0 0 0 436,806.5 H578 M393,612.5 H578" />
-        <path d="M616,612.5 H759 A97,97 0 0 1 759,806.5 H771 A102,102 0 0 1 771,1010.5 H636.5 V657" />
-        <path d="M653,806.5 H759" />
+        <path d={bPath} />
       </g>
     </>
   );
