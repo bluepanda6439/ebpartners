@@ -3,15 +3,16 @@ import { PostCard } from "@/components/blog/post-card";
 import { Container } from "@/components/layout/container";
 import type { BlogPostMeta } from "@/lib/blog-format";
 import type { HomeCopy } from "@/lib/home-copy";
+import type { Locale } from "@/lib/i18n";
 
 export function BlogTeaserSection({
   copy,
   posts,
-  showLanguageNote = false,
+  locale,
 }: {
   copy: HomeCopy["blog"];
   posts: BlogPostMeta[];
-  showLanguageNote?: boolean;
+  locale: Locale;
 }) {
   if (posts.length === 0) {
     return null;
@@ -28,9 +29,6 @@ export function BlogTeaserSection({
             <h2 className="font-serif text-4xl font-medium leading-tight md:text-5xl">
               {copy.title}
             </h2>
-            {showLanguageNote ? (
-              <p className="text-sm font-semibold text-muted">{copy.postsLanguage} (PL)</p>
-            ) : null}
           </div>
           <Link
             href="/blog/"
@@ -41,7 +39,7 @@ export function BlogTeaserSection({
         </div>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {posts.slice(0, 3).map((post) => (
-            <PostCard key={post.slug} post={post} readLabel={copy.read} />
+            <PostCard key={post.slug} post={post} locale={locale} readLabel={copy.read} />
           ))}
         </div>
 </Container>

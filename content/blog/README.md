@@ -22,3 +22,23 @@ Treść: `## Nagłówek`, akapity, listy `- ` i `1. `, `**pogrubienie**`,
 `> - ...` wyświetla się jako zielona ramka na górze wpisu.
 
 `sample: true` oznacza wpis przykładowy (pokazuje ostrzeżenie „do sprawdzenia”).
+
+## Tłumaczenia
+
+Plik w tym folderze to wersja polska. Tłumaczenia mają **tę samą nazwę pliku**
+w podfolderze z kodem języka:
+
+```
+content/blog/en/RRRR-MM-DD-adres-wpisu.md   angielski
+content/blog/uk/...                          ukraiński
+content/blog/ru/...                          rosyjski
+content/blog/es/...                          hiszpański
+content/blog/sn/...                          shona
+content/blog/tr/...                          turecki
+```
+
+W tłumaczeniu przetłumacz title, category, excerpt i treść (także „W skrócie”,
+nagłówki i opisy linków w „Źródłach”); date zostaje ta sama. Czytelnik widzi
+wpis w języku wybranym na stronie i może go przełączyć nad tytułem wpisu.
+Gdy tłumaczenia brakuje, strona pokazuje wersję angielską, a gdy i jej
+nie ma, polską.

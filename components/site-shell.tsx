@@ -50,7 +50,7 @@ export function SiteShell({ posts }: { posts: BlogPostMeta[] }) {
           waPrefix={home.contactBar.waAboutService}
         />
         <StepsSection copy={home.steps} />
-        <BlogTeaserSection copy={home.blog} posts={posts} showLanguageNote={locale !== "pl"} />
+        <BlogTeaserSection copy={home.blog} posts={posts} locale={locale} />
         <TestimonialsSection locale={locale} />
         <AboutSection copy={copy.about} />
         <FaqSection
