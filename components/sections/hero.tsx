@@ -1,18 +1,24 @@
-import Link from "next/link";
+"use client";
+
 import { Container } from "@/components/layout/container";
+import {
+  HeroBackground,
+  useHeroBackgroundVariant,
+} from "@/components/sections/hero-background";
 import { ArrowIcon } from "@/components/ui/arrow-icon";
-import { formatPostDate, type BlogPostMeta } from "@/lib/blog-format";
 import type { HomeCopy } from "@/lib/home-copy";
 
 type HeroSectionProps = {
   copy: HomeCopy["hero"];
-  latestPost?: BlogPostMeta;
 };
 
-export function HeroSection({ copy, latestPost }: HeroSectionProps) {
+export function HeroSection({ copy }: HeroSectionProps) {
+  const backgroundVariant = useHeroBackgroundVariant();
+
   return (
     <section className="section-fade relative isolate overflow-hidden bg-forest pb-20 pt-16 text-white md:pb-24 md:pt-20">
       <div className="glow-orb -right-24 top-10 bg-gold/30" />
+      <HeroBackground variant={backgroundVariant} />
       <Container className="relative grid items-center gap-14 lg:grid-cols-[1.15fr_0.85fr]">
         <div className="flex flex-col gap-7">
           <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-gold-soft">
@@ -53,30 +59,6 @@ export function HeroSection({ copy, latestPost }: HeroSectionProps) {
           </dl>
         </div>
 
-        <div className="hidden flex-col gap-4 lg:flex">
-          {latestPost ? (
-            <Link
-              href={`/blog/${latestPost.slug}/`}
-              className="group flex flex-col gap-4 rounded-3xl bg-background p-7 text-foreground shadow-[0_30px_80px_-40px_rgba(0,0,0,0.6)] transition hover:-translate-y-1"
-            >
-              <span className="flex items-center justify-between text-[13px]">
-                <span className="font-bold uppercase tracking-[0.16em] text-gold-ink">
-                  {copy.latestPost}
-                </span>
-                <span className="text-muted">{formatPostDate(latestPost.date)}</span>
-              </span>
-              <span className="font-serif text-2xl leading-snug">
-                {latestPost.title}
-              </span>
-              <span className="text-[15px] leading-7 text-muted">
-                {latestPost.excerpt}
-              </span>
-              <span className="inline-flex items-center gap-2 font-bold text-forest group-hover:text-gold-ink">
-                {copy.readPost} <ArrowIcon />
-              </span>
-            </Link>
-          ) : null}
-        </div>
       </Container>
     </section>
   );

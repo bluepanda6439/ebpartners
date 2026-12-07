@@ -1,6 +1,7 @@
 # Wpisy na blog
 
 Każdy wpis to jeden plik `RRRR-MM-DD-adres-wpisu.md` w tym folderze.
+Gdy jednego dnia jest kilka wpisów: `RRRR-MM-DD-1-adres.md`, `RRRR-MM-DD-2-adres.md` (1 = na górze).
 Adres wpisu na stronie to `/blog/adres-wpisu/`.
 
 Nagłówek pliku:

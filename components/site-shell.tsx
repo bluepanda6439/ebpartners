@@ -41,7 +41,7 @@ export function SiteShell({ posts }: { posts: BlogPostMeta[] }) {
         latestPost={latestPost}
       />
       <main>
-        <HeroSection copy={home.hero} latestPost={latestPost} />
+        <HeroSection copy={home.hero} />
         <ServicesSection copy={home.services} waPrefix={home.contactBar.waAboutService} />
         <BusinessSection
           copy={home.business}

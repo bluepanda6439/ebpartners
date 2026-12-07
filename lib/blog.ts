@@ -5,7 +5,7 @@ import type { BlogPostMeta } from "@/lib/blog-format";
 
 export { formatPostDate, type BlogPostMeta } from "@/lib/blog-format";
 
-export type BlogPost = BlogPostMeta & { body: string };
+export type BlogPost = BlogPostMeta & { body: string; fileName: string };
 
 const blogDir = path.join(process.cwd(), "content", "blog");
 
@@ -26,8 +26,10 @@ function parseFile(fileName: string): BlogPost {
   }
 
   return {
-    // Nazwa pliku: RRRR-MM-DD-adres-wpisu.md → adres-wpisu
-    slug: fileName.replace(/^\d{4}-\d{2}-\d{2}-/, "").replace(/\.md$/, ""),
+    // Nazwa pliku: RRRR-MM-DD-adres-wpisu.md (opcjonalnie RRRR-MM-DD-N-adres-wpisu.md,
+    // gdy jednego dnia jest kilka wpisów) → adres-wpisu
+    slug: fileName.replace(/^\d{4}-\d{2}-\d{2}-(\d+-)?/, "").replace(/\.md$/, ""),
+    fileName,
     title: meta.title ?? "",
     date: meta.date ?? "",
     category: meta.category ?? "",
@@ -48,13 +50,17 @@ export function getAllPosts(): BlogPost[] {
     .readdirSync(blogDir)
     .filter((file) => file.endsWith(".md") && file !== "README.md")
     .map(parseFile)
-    .sort((a, b) => b.date.localeCompare(a.date));
+    .sort(
+      (a, b) =>
+        b.date.localeCompare(a.date) || a.fileName.localeCompare(b.fileName),
+    );
 }
 
 export function getPostMetas(): BlogPostMeta[] {
   return getAllPosts().map((post) => {
-    const { body: _body, ...meta } = post;
+    const { body: _body, fileName: _fileName, ...meta } = post;
     void _body;
+    void _fileName;
     return meta;
   });
 }
