@@ -55,11 +55,11 @@ export function SiteHeader({
           ) : (
             <span />
           )}
-          <span className="hidden items-center gap-5 md:flex">
-            <a href={contactPhones[0].href} className="hover:text-white">
+          <span className="hidden items-center gap-6 text-[15px] font-semibold tracking-[0.01em] text-gold-soft md:flex">
+            <a href={contactPhones[0].href} className="transition hover:text-white">
               {contactPhones[0].phone}
             </a>
-            <a href={`mailto:${contactEmail}`} className="hover:text-white">
+            <a href={`mailto:${contactEmail}`} className="transition hover:text-white">
               {contactEmail}
             </a>
           </span>
