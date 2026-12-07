@@ -121,7 +121,8 @@ const englishTeamMembers = [
         "name": "Chido Bennadette Hanyani",
         "shortName": "Benna",
         "paragraphs": [
-            "Benna brings over 8 years of international professional experience, including work in Malaysia, South Africa and Poland.",
+            "Chido Bennadette Hanyani, known to her clients as Benna, has over 8 years of international professional experience, including in migration, employment, compliance and corporate matters.",
+            "Having worked in Malaysia, South Africa and Poland, she understands first-hand what it means to start life and work in a new country. At E&B Partners, she helps clients go through formalities calmly, with a clear plan for the next steps.",
             "She holds an LLB Laws degree from the University of London and an LLM in International and European Law from the University of Wroclaw."
         ]
     },
@@ -129,8 +130,9 @@ const englishTeamMembers = [
         "name": "Ewelina Bojczuk",
         "shortName": "Ewelina",
         "paragraphs": [
-            "Ewelina has over 9 years of experience working with individuals and businesses. At E&B Partners, she helps organize documents and administrative paperwork.",
-            "She holds a Master's degree in Law from the University of Silesia in Katowice."
+            "Ewelina Bojczuk has over 9 years of experience supporting individuals, entrepreneurs and companies in administrative, employment, corporate and migration-related matters.",
+            "She knows the Polish administrative system and how offices work in practice. At E&B Partners, she helps foreign nationals and companies organize their documents, employer obligations and migration procedures.",
+            "She holds a Master's degree in Law from the University of Silesia in Katowice. Her approach is structured and precise, so that complex procedures become easier to understand and manage."
         ]
     }
 ];
@@ -408,7 +410,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna ma ponad 8 lat międzynarodowego doświadczenia zawodowego, zdobytego między innymi w Malezji, Republice Południowej Afryki i Polsce.",
+                        "Chido Bennadette Hanyani, dla klientów Benna, ma ponad 8 lat międzynarodowego doświadczenia zawodowego, m.in. w obszarze migracji, zatrudnienia, compliance i spraw korporacyjnych.",
+                        "Pracowała w Malezji, RPA i Polsce, więc dobrze rozumie sytuację osób, które zaczynają życie i pracę w nowym kraju. W E&B Partners pomaga klientom przejść przez formalności spokojnie, z jasnym planem kolejnych kroków.",
                         "Ukończyła studia prawnicze (LLB) na Uniwersytecie Londyńskim oraz prawo międzynarodowe i europejskie (LLM) na Uniwersytecie Wrocławskim."
                     ]
                 },
@@ -416,8 +419,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina ma ponad 9 lat doświadczenia we współpracy z osobami indywidualnymi i firmami. W E&B Partners pomaga uporządkować dokumenty i formalności administracyjne.",
-                        "Ukończyła studia magisterskie na kierunku Nauki Prawne na Uniwersytecie Śląskim w Katowicach."
+                        "Ewelina Bojczuk ma ponad 9 lat doświadczenia we wspieraniu osób indywidualnych, przedsiębiorców i firm w sprawach administracyjnych, pracowniczych, korporacyjnych i migracyjnych.",
+                        "Dobrze zna polski system administracyjny i sposób pracy urzędów. W E&B Partners pomaga cudzoziemcom i firmom uporządkować dokumenty, obowiązki pracodawcy i procedury migracyjne.",
+                        "Ukończyła studia magisterskie na kierunku Nauki Prawne na Uniwersytecie Śląskim w Katowicach. Pracuje w sposób uporządkowany i precyzyjny, tak żeby złożone procedury były łatwiejsze do zrozumienia."
                     ]
                 }
             ],
@@ -615,7 +619,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Бенна має понад 8 років міжнародного професійного досвіду, зокрема в Малайзії, Південній Африці та Польщі.",
+                        "Чідо Беннадетт Ханьяні, для клієнтів Бенна, має понад 8 років міжнародного професійного досвіду, зокрема у сферах міграції, працевлаштування, compliance та корпоративних питань.",
+                        "Вона працювала в Малайзії, Південній Африці та Польщі, тож добре розуміє, що означає починати життя і роботу в новій країні. В E&B Partners вона допомагає клієнтам спокійно пройти формальності, з чітким планом наступних кроків.",
                         "Вона має ступінь LLB Laws Університету Лондона та LLM з міжнародного і європейського права Вроцлавського університету."
                     ]
                 },
@@ -623,8 +628,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Евеліна має понад 9 років досвіду роботи з приватними особами та компаніями. В E&B Partners допомагає впорядкувати документи й адміністративні формальності.",
-                        "Вона має магістерський ступінь з права Сілезького університету в Катовіце."
+                        "Евеліна Бойчук має понад 9 років досвіду підтримки приватних осіб, підприємців і компаній в адміністративних, трудових, корпоративних та міграційних питаннях.",
+                        "Вона добре знає польську адміністративну систему і те, як працюють установи на практиці. В E&B Partners допомагає іноземцям і компаніям упорядкувати документи, обов'язки роботодавця та міграційні процедури.",
+                        "Вона має магістерський ступінь з права Сілезького університету в Катовіце. Працює впорядковано й точно, щоб складні процедури було легше зрозуміти."
                     ]
                 }
             ],
@@ -822,7 +828,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Бенна имеет более 8 лет международного профессионального опыта, в том числе в Малайзии, Южной Африке и Польше.",
+                        "Чидо Беннадетт Ханьяни, для клиентов Бенна, имеет более 8 лет международного профессионального опыта, в том числе в сферах миграции, трудоустройства, compliance и корпоративных вопросов.",
+                        "Она работала в Малайзии, Южной Африке и Польше, поэтому хорошо понимает, что значит начинать жизнь и работу в новой стране. В E&B Partners она помогает клиентам спокойно пройти формальности, с четким планом следующих шагов.",
                         "Она имеет степень LLB Laws Лондонского университета и LLM по международному и европейскому праву Вроцлавского университета."
                     ]
                 },
@@ -830,8 +837,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Эвелина имеет более 9 лет опыта работы с частными лицами и компаниями. В E&B Partners помогает упорядочить документы и административные формальности.",
-                        "Она имеет степень магистра права Силезского университета в Катовице."
+                        "Эвелина Бойчук имеет более 9 лет опыта поддержки частных лиц, предпринимателей и компаний в административных, трудовых, корпоративных и миграционных вопросах.",
+                        "Она хорошо знает польскую административную систему и то, как учреждения работают на практике. В E&B Partners помогает иностранцам и компаниям упорядочить документы, обязанности работодателя и миграционные процедуры.",
+                        "Она имеет степень магистра права Силезского университета в Катовице. Работает упорядоченно и точно, чтобы сложные процедуры было легче понять."
                     ]
                 }
             ],
@@ -1029,7 +1037,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna cuenta con más de 8 años de experiencia profesional internacional, incluyendo trabajo en Malasia, Sudáfrica y Polonia.",
+                        "Chido Bennadette Hanyani, Benna para sus clientes, cuenta con más de 8 años de experiencia profesional internacional, entre otros en migración, empleo, compliance y asuntos corporativos.",
+                        "Ha trabajado en Malasia, Sudáfrica y Polonia, por lo que entiende bien lo que significa empezar a vivir y trabajar en un nuevo país. En E&B Partners ayuda a los clientes a realizar sus trámites con tranquilidad y con un plan claro de los siguientes pasos.",
                         "Tiene un LLB Laws por la University of London y un LLM en Derecho Internacional y Europeo por la Universidad de Wrocław."
                     ]
                 },
@@ -1037,8 +1046,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina cuenta con más de 9 años de experiencia trabajando con particulares y empresas. En E&B Partners ayuda a organizar documentos y trámites administrativos.",
-                        "Tiene un máster en Derecho por la Universidad de Silesia en Katowice."
+                        "Ewelina Bojczuk cuenta con más de 9 años de experiencia apoyando a particulares, emprendedores y empresas en asuntos administrativos, laborales, corporativos y migratorios.",
+                        "Conoce bien el sistema administrativo polaco y cómo funcionan las oficinas en la práctica. En E&B Partners ayuda a extranjeros y empresas a organizar sus documentos, las obligaciones del empleador y los procedimientos migratorios.",
+                        "Tiene un máster en Derecho por la Universidad de Silesia en Katowice. Trabaja de forma ordenada y precisa, para que los procedimientos complejos sean más fáciles de entender."
                     ]
                 }
             ],
@@ -1236,7 +1246,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna ane makore anopfuura 8 eruzivo rwebasa munyika dzakasiyana, kusanganisira Malaysia, South Africa nePoland.",
+                        "Chido Bennadette Hanyani, anozivikanwa nevatengi vake seBenna, ane makore anopfuura 8 eruzivo rwebasa munyika dzakasiyana, kusanganisira nyaya dzekufamba kwevanhu, mabasa, compliance nemakambani.",
+                        "Akashanda kuMalaysia, South Africa nePoland, saka anonzwisisa zvazvinoreva kutanga hupenyu nebasa munyika itsva. MuE&B Partners anobatsira vatengi kupedza magwaro nemutsindo, vaine hurongwa hwakajeka hwematanho anotevera.",
                         "Ane LLB Laws kubva kuUniversity of London uye LLM in International and European Law kubva kuUniversity of Wroclaw."
                     ]
                 },
@@ -1244,8 +1255,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina ane makore anopfuura 9 eruzivo rwekushanda nevanhu nemakambani. MuE&B Partners anobatsira kuronga magwaro nemabasa emahofisi.",
-                        "Ane Master's degree in Law kubva kuUniversity of Silesia in Katowice."
+                        "Ewelina Bojczuk ane makore anopfuura 9 eruzivo rwekutsigira vanhu, vanoita mabhizimusi nemakambani munyaya dzemahofisi, dzemabasa, dzemakambani nedzekufamba kwevanhu.",
+                        "Anoziva zvakanaka masisitimu emahofisi ePoland uye mashandiro awo. MuE&B Partners anobatsira vanhu vekunze nemakambani kuronga magwaro, mabasa evashandirwi nemaitiro ekugara munyika.",
+                        "Ane Master's degree in Law kubva kuUniversity of Silesia in Katowice. Anoshanda zvakarongeka uye nemazvo, kuti maitiro akaoma ave nyore kunzwisisa."
                     ]
                 }
             ],
@@ -1443,7 +1455,8 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
                     "paragraphs": [
-                        "Benna, Malezya, Güney Afrika ve Polonya dahil olmak üzere 8 yılı aşkın uluslararası mesleki deneyime sahiptir.",
+                        "Müşterilerinin Benna olarak tanıdığı Chido Bennadette Hanyani, göç, istihdam, compliance ve şirket işleri dahil olmak üzere 8 yılı aşkın uluslararası mesleki deneyime sahiptir.",
+                        "Malezya, Güney Afrika ve Polonya'da çalışmış olduğundan yeni bir ülkede hayata ve işe başlamanın ne demek olduğunu iyi bilir. E&B Partners'ta müşterilerin işlemleri sakin bir şekilde ve sonraki adımların net bir planıyla tamamlamasına yardımcı olur.",
                         "University of London'dan LLB Laws ve Wrocław Üniversitesi'nden Uluslararası ve Avrupa Hukuku alanında LLM derecesine sahiptir."
                     ]
                 },
@@ -1451,8 +1464,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
                     "paragraphs": [
-                        "Ewelina, bireyler ve şirketlerle çalışmada 9 yılı aşkın deneyime sahiptir. E&B Partners’ta belgelerin ve idari evrak işlemlerinin düzenlenmesine yardımcı olur.",
-                        "Katowice'deki Silezya Üniversitesi'nden Hukuk alanında yüksek lisans derecesine sahiptir."
+                        "Ewelina Bojczuk, bireyleri, girişimcileri ve şirketleri idari, çalışma, şirket ve göçle ilgili konularda destekleme alanında 9 yılı aşkın deneyime sahiptir.",
+                        "Polonya idari sistemini ve kurumların pratikte nasıl çalıştığını iyi bilir. E&B Partners'ta yabancıların ve şirketlerin belgelerini, işveren yükümlülüklerini ve göç prosedürlerini düzenlemelerine yardımcı olur.",
+                        "Katowice'deki Silezya Üniversitesi'nden Hukuk alanında yüksek lisans derecesine sahiptir. Karmaşık prosedürlerin daha kolay anlaşılması için düzenli ve titiz çalışır."
                     ]
                 }
             ],
