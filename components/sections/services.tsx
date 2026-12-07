@@ -1,59 +1,147 @@
-"use client";
-
-import Image from "next/image";
-
 import { Container } from "@/components/layout/container";
-import { assetPath } from "@/lib/asset-path";
-import type { SiteCopy } from "@/lib/i18n";
-import type { AudienceKey } from "@/lib/site-data";
+import type { HomeCopy, ServiceItem } from "@/lib/home-copy";
 
-type ServicesSectionProps = {
-  audience: AudienceKey;
-  copy: SiteCopy["services"];
-};
-
-export function ServicesSection({ audience, copy }: ServicesSectionProps) {
-  const activeServices = copy.groups[audience];
-
+function NewBadge({ label, dark = false }: { label: string; dark?: boolean }) {
   return (
-    <section
-      id="uslugi"
-      className="section-fade relative isolate overflow-hidden border-b border-border bg-background py-16 md:py-24"
+    <span
+      className={`rounded-full px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.1em] ${
+        dark ? "bg-gold-soft text-forest-deep" : "bg-[#fbf3e2] text-gold-ink"
+      }`}
     >
-      <Image
-        src={assetPath("/images/review-docs-together.jpg")}
-        alt="Organizing documents together"
-        fill
-        sizes="100vw"
-        className="object-cover opacity-92 motion-safe:animate-[imageDrift_18s_ease-in-out_infinite_alternate]"
-        style={{ objectPosition: "56% 50%" }}
-      />
-      <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(248,246,241,0.82)_0%,rgba(248,246,241,0.58)_36%,rgba(248,246,241,0.24)_66%,rgba(12,52,39,0.08)_100%)]" />
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(248,246,241,0.62)_0%,rgba(207,178,125,0.14)_22%,rgba(248,246,241,0.3)_78%,var(--background)_100%)]" />
-      <Container className="relative z-10">
-        <div className="reveal-on-scroll mb-10 max-w-3xl">
-          <p className="text-base font-semibold uppercase tracking-[0.32em] text-gold md:text-xl">
-            {copy.eyebrow}
-          </p>
-          <h2 className="mt-4 font-serif text-3xl leading-tight md:text-5xl">
-            {copy.title}
-          </h2>
-          <p className="mt-5 max-w-2xl text-base font-semibold uppercase leading-8 tracking-[0.18em] text-gold md:text-lg">
-            {activeServices.intro}
-          </p>
+      {label}
+    </span>
+  );
+}
+
+function ServiceCard({
+  item,
+  index,
+  badge,
+}: {
+  item: ServiceItem;
+  index: number;
+  badge: string;
+}) {
+  return (
+    <article className="reveal-on-scroll flex flex-col gap-3 rounded-2xl border border-border bg-surface p-6 transition duration-300 hover:-translate-y-1 hover:border-gold/50 hover:shadow-[0_18px_52px_-36px_rgba(12,52,39,0.5)]">
+      <div className="flex items-center justify-between gap-3">
+        <span className="font-serif text-[15px] text-gold-ink">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+        {item.isNew ? <NewBadge label={badge} /> : null}
+      </div>
+      <h3 className="text-[1.2rem] font-bold leading-snug text-forest">
+        {item.title}
+      </h3>
+      <p className="text-[15px] leading-7 text-muted">{item.description}</p>
+    </article>
+  );
+}
+
+export function ServicesSection({ copy }: { copy: HomeCopy["services"] }) {
+  return (
+    <section id="uslugi" className="pb-10 pt-20 md:pt-28">
+      <Container className="flex flex-col gap-10">
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <div className="flex max-w-2xl flex-col gap-4">
+            <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-gold-ink">
+              {copy.eyebrow}
+            </p>
+            <h2 className="font-serif text-4xl font-medium leading-tight md:text-5xl">
+              {copy.title}
+            </h2>
+          </div>
+          <p className="max-w-md text-base leading-7 text-muted">{copy.intro}</p>
         </div>
-        <div className="grid gap-4 md:grid-cols-2">
-          {activeServices.items.map((item) => (
-            <article
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {copy.items.map((item, index) => (
+            <ServiceCard
               key={item.title}
-              className="rounded-2xl border border-white/70 bg-white/86 p-6 shadow-[0_10px_40px_-30px_rgba(0,0,0,0.35)] backdrop-blur-sm transition duration-500 hover:-translate-y-1 hover:border-gold/45 hover:bg-white/94 hover:shadow-[0_18px_52px_-36px_rgba(12,52,39,0.5)]"
-            >
-              <div className="mb-5 h-1.5 w-16 rounded-full bg-forest" />
-              <h3 className="mb-3 text-xl font-semibold">{item.title}</h3>
-              <p className="text-sm leading-7 text-muted">{item.description}</p>
-            </article>
+              item={item}
+              index={index}
+              badge={copy.newBadge}
+            />
           ))}
         </div>
+      </Container>
+    </section>
+  );
+}
+
+export function BusinessSection({
+  copy,
+  badge,
+}: {
+  copy: HomeCopy["business"];
+  badge: string;
+}) {
+  return (
+    <section id="firmy" className="pb-20 pt-10 md:pb-28">
+      <Container>
+        <div className="grid gap-10 rounded-[2rem] bg-forest p-8 text-white md:p-14 lg:grid-cols-[0.9fr_1.1fr]">
+          <div className="flex flex-col gap-5">
+            <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-gold-soft">
+              {copy.eyebrow}
+            </p>
+            <h2 className="font-serif text-4xl font-medium leading-tight md:text-[2.75rem]">
+              {copy.title}
+            </h2>
+            <p className="text-base leading-7 text-white/80">{copy.body}</p>
+            <a
+              href="#kontakt"
+              className="self-start rounded-full bg-gold-soft px-6 py-3.5 font-bold text-forest-deep transition hover:bg-white"
+            >
+              {copy.cta} →
+            </a>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2">
+            {copy.items.map((item) => (
+              <div
+                key={item.title}
+                className="flex flex-col gap-2 rounded-2xl border border-white/14 bg-white/6 p-5"
+              >
+                {item.isNew ? (
+                  <span className="self-start">
+                    <NewBadge label={badge} dark />
+                  </span>
+                ) : null}
+                <h3 className="text-[1.05rem] font-bold">{item.title}</h3>
+                <p className="text-sm leading-6 text-white/75">{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+export function StepsSection({ copy }: { copy: HomeCopy["steps"] }) {
+  return (
+    <section className="pb-20 md:pb-28">
+      <Container className="flex flex-col gap-10">
+        <div className="flex flex-col gap-4">
+          <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-gold-ink">
+            {copy.eyebrow}
+          </p>
+          <h2 className="font-serif text-4xl font-medium leading-tight md:text-5xl">
+            {copy.title}
+          </h2>
+        </div>
+        <ol className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {copy.items.map((step, index) => (
+            <li
+              key={step.title}
+              className="flex flex-col gap-3 border-t-2 border-forest pt-5"
+            >
+              <span className="font-serif text-4xl leading-none text-gold-ink">
+                {index + 1}
+              </span>
+              <h3 className="text-lg font-bold">{step.title}</h3>
+              <p className="text-[15px] leading-7 text-muted">{step.description}</p>
+            </li>
+          ))}
+        </ol>
       </Container>
     </section>
   );

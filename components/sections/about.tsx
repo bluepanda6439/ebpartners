@@ -14,7 +14,7 @@ export function AboutSection({ copy }: AboutSectionProps) {
       <Container>
         <div className="mb-12 grid gap-6 md:grid-cols-[0.9fr_1.1fr] md:items-end">
           <div className="space-y-4">
-            <p className="text-sm uppercase tracking-[0.2em] text-gold">
+            <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-gold-ink">
               {copy.eyebrow}
             </p>
             <h2 className="font-serif text-3xl leading-tight md:text-5xl">

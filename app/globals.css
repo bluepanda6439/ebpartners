@@ -12,6 +12,8 @@
   --gold: #b9934f;
   --gold-soft: #cfb27d;
   --border: #e4ddd1;
+  /* ciemniejsze złoto do małych napisów na jasnym tle (kontrast AA) */
+  --gold-ink: #8a6a2f;
 }
 
 @theme inline {
@@ -26,18 +28,17 @@
   --color-gold: var(--gold);
   --color-gold-soft: var(--gold-soft);
   --color-border: var(--border);
-  --font-sans:
-    "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Helvetica, Arial,
+  --color-gold-ink: var(--gold-ink);
+  --font-sans: var(--font-manrope), "Segoe UI", "Helvetica Neue", Arial,
     sans-serif;
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Garamond,
-    "Times New Roman", serif;
+  --font-serif: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+  --font-brand: var(--font-jost), "Avenir Next", Avenir, sans-serif;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: "Avenir Next", Avenir, "Segoe UI", "Helvetica Neue", Helvetica,
-    Arial, sans-serif;
+  font-family: var(--font-manrope), "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 html {

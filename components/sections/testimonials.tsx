@@ -112,7 +112,7 @@ export function TestimonialsSection({ locale }: { locale: Locale }) {
       <Container>
         <div className="mb-10 grid gap-6 md:mb-12 md:grid-cols-[1.2fr_0.8fr] md:items-end md:gap-12">
           <div>
-            <p className="mb-4 text-sm uppercase tracking-[0.2em] text-gold">{copy.eyebrow}</p>
+            <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.18em] text-gold-ink">{copy.eyebrow}</p>
             <h2 id="testimonials-title" className="font-serif text-3xl leading-tight text-forest md:text-5xl">
               {copy.title}
               <span className="mt-1 block italic">{copy.titleAccent}</span>
