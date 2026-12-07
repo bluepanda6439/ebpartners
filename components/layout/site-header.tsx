@@ -65,7 +65,7 @@ export function SiteHeader({
           </span>
         </div>
       </div>
-      <header className="sticky top-0 z-50 border-b border-white/10 bg-forest/96 text-white backdrop-blur-md">
+      <header className="sticky top-0 z-50 border-b border-gold-soft/70 bg-forest/96 text-white backdrop-blur-md">
         <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-5 py-2.5 md:gap-5 md:px-10 md:py-4">
           <a href={homeHref || "#"} aria-label="E&B Partners" className="flex shrink-0 text-[16px] md:text-[22px]">
             <EbLogo markClassName="h-12 w-auto md:h-20" />
