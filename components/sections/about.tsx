@@ -47,6 +47,11 @@ export function AboutSection({ copy }: AboutSectionProps) {
                 <h3 className="mt-3 font-serif text-2xl leading-tight text-foreground md:text-3xl">
                   {member.name}
                 </h3>
+                {member.highlight ? (
+                  <p className="mt-4 border-l-2 border-gold pl-4 font-serif text-lg italic leading-7 text-forest">
+                    {member.highlight}
+                  </p>
+                ) : null}
                 <div className="mt-6 space-y-4 text-sm leading-7 text-muted">
                   {member.paragraphs.map((paragraph) => (
                     <p key={paragraph}>{paragraph}</p>

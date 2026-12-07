@@ -85,6 +85,7 @@ export type SiteCopy = {
         members: ReadonlyArray<{
             name: string;
             shortName: string;
+            highlight?: string;
             paragraphs: ReadonlyArray<string>;
         }>;
     };
@@ -121,6 +122,7 @@ const englishTeamMembers = [
     {
         "name": "Chido Bennadette Hanyani",
         "shortName": "Benna",
+        "highlight": "Benna has a legal education and professional experience. At E&B Partners, she focuses on the administrative side of clients' cases.",
         "paragraphs": [
             "Chido Bennadette Hanyani, known to her clients as Benna, has over 8 years of international professional experience, including in migration, employment, compliance and corporate matters.",
             "Having worked in Malaysia, South Africa and Poland, she understands first-hand what it means to start life and work in a new country. At E&B Partners, she helps clients go through formalities calmly, with a clear plan for the next steps.",
@@ -130,6 +132,7 @@ const englishTeamMembers = [
     {
         "name": "Ewelina Bojczuk",
         "shortName": "Ewelina",
+        "highlight": "Ewelina has a legal education and professional experience. At E&B Partners, she focuses on the administrative side of clients' cases.",
         "paragraphs": [
             "Ewelina Bojczuk has over 9 years of experience supporting individuals, entrepreneurs and companies in administrative, employment, corporate and migration-related matters.",
             "She knows the Polish administrative system and how offices work in practice. At E&B Partners, she helps foreign nationals and companies organize their documents, employer obligations and migration procedures.",
@@ -443,6 +446,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
+                    "highlight": "Benna ma wykształcenie prawnicze i doświadczenie zawodowe. W E&B Partners zajmuje się administracyjną stroną spraw klientów.",
                     "paragraphs": [
                         "Chido Bennadette Hanyani, dla klientów Benna, ma ponad 8 lat międzynarodowego doświadczenia zawodowego, m.in. w obszarze migracji, zatrudnienia, compliance i spraw korporacyjnych.",
                         "Pracowała w Malezji, RPA i Polsce, więc dobrze rozumie sytuację osób, które zaczynają życie i pracę w nowym kraju. W E&B Partners pomaga klientom przejść przez formalności spokojnie, z jasnym planem kolejnych kroków.",
@@ -452,6 +456,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
+                    "highlight": "Ewelina ma wykształcenie prawnicze i doświadczenie zawodowe. W E&B Partners zajmuje się administracyjną stroną spraw klientów.",
                     "paragraphs": [
                         "Ewelina Bojczuk ma ponad 9 lat doświadczenia we wspieraniu osób indywidualnych, przedsiębiorców i firm w sprawach administracyjnych, pracowniczych, korporacyjnych i migracyjnych.",
                         "Dobrze zna polski system administracyjny i sposób pracy urzędów. W E&B Partners pomaga cudzoziemcom i firmom uporządkować dokumenty, obowiązki pracodawcy i procedury migracyjne.",
@@ -685,6 +690,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
+                    "highlight": "Бенна має юридичну освіту та професійний досвід. В E&B Partners вона займається адміністративною стороною справ клієнтів.",
                     "paragraphs": [
                         "Чідо Беннадетт Ханьяні, для клієнтів Бенна, має понад 8 років міжнародного професійного досвіду, зокрема у сферах міграції, працевлаштування, compliance та корпоративних питань.",
                         "Вона працювала в Малайзії, Південній Африці та Польщі, тож добре розуміє, що означає починати життя і роботу в новій країні. В E&B Partners вона допомагає клієнтам спокійно пройти формальності, з чітким планом наступних кроків.",
@@ -694,6 +700,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
+                    "highlight": "Евеліна має юридичну освіту та професійний досвід. В E&B Partners вона займається адміністративною стороною справ клієнтів.",
                     "paragraphs": [
                         "Евеліна Бойчук має понад 9 років досвіду підтримки приватних осіб, підприємців і компаній в адміністративних, трудових, корпоративних та міграційних питаннях.",
                         "Вона добре знає польську адміністративну систему і те, як працюють установи на практиці. В E&B Partners допомагає іноземцям і компаніям упорядкувати документи, обов'язки роботодавця та міграційні процедури.",
@@ -927,6 +934,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
+                    "highlight": "Бенна имеет юридическое образование и профессиональный опыт. В E&B Partners она занимается административной стороной дел клиентов.",
                     "paragraphs": [
                         "Чидо Беннадетт Ханьяни, для клиентов Бенна, имеет более 8 лет международного профессионального опыта, в том числе в сферах миграции, трудоустройства, compliance и корпоративных вопросов.",
                         "Она работала в Малайзии, Южной Африке и Польше, поэтому хорошо понимает, что значит начинать жизнь и работу в новой стране. В E&B Partners она помогает клиентам спокойно пройти формальности, с четким планом следующих шагов.",
@@ -936,6 +944,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
+                    "highlight": "Эвелина имеет юридическое образование и профессиональный опыт. В E&B Partners она занимается административной стороной дел клиентов.",
                     "paragraphs": [
                         "Эвелина Бойчук имеет более 9 лет опыта поддержки частных лиц, предпринимателей и компаний в административных, трудовых, корпоративных и миграционных вопросах.",
                         "Она хорошо знает польскую административную систему и то, как учреждения работают на практике. В E&B Partners помогает иностранцам и компаниям упорядочить документы, обязанности работодателя и миграционные процедуры.",
@@ -1169,6 +1178,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
+                    "highlight": "Benna tiene formación jurídica y experiencia profesional. En E&B Partners se ocupa de la parte administrativa de los trámites de los clientes.",
                     "paragraphs": [
                         "Chido Bennadette Hanyani, Benna para sus clientes, cuenta con más de 8 años de experiencia profesional internacional, entre otros en migración, empleo, compliance y asuntos corporativos.",
                         "Ha trabajado en Malasia, Sudáfrica y Polonia, por lo que entiende bien lo que significa empezar a vivir y trabajar en un nuevo país. En E&B Partners ayuda a los clientes a realizar sus trámites con tranquilidad y con un plan claro de los siguientes pasos.",
@@ -1178,6 +1188,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
+                    "highlight": "Ewelina tiene formación jurídica y experiencia profesional. En E&B Partners se ocupa de la parte administrativa de los trámites de los clientes.",
                     "paragraphs": [
                         "Ewelina Bojczuk cuenta con más de 9 años de experiencia apoyando a particulares, emprendedores y empresas en asuntos administrativos, laborales, corporativos y migratorios.",
                         "Conoce bien el sistema administrativo polaco y cómo funcionan las oficinas en la práctica. En E&B Partners ayuda a extranjeros y empresas a organizar sus documentos, las obligaciones del empleador y los procedimientos migratorios.",
@@ -1411,6 +1422,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
+                    "highlight": "Benna ane dzidzo yezvemitemo uye ruzivo rwebasa. MuE&B Partners anotarisira divi remahofisi renyaya dzevatengi.",
                     "paragraphs": [
                         "Chido Bennadette Hanyani, anozivikanwa nevatengi vake seBenna, ane makore anopfuura 8 eruzivo rwebasa munyika dzakasiyana, kusanganisira nyaya dzekufamba kwevanhu, mabasa, compliance nemakambani.",
                         "Akashanda kuMalaysia, South Africa nePoland, saka anonzwisisa zvazvinoreva kutanga hupenyu nebasa munyika itsva. MuE&B Partners anobatsira vatengi kupedza magwaro nemutsindo, vaine hurongwa hwakajeka hwematanho anotevera.",
@@ -1420,6 +1432,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
+                    "highlight": "Ewelina ane dzidzo yezvemitemo uye ruzivo rwebasa. MuE&B Partners anotarisira divi remahofisi renyaya dzevatengi.",
                     "paragraphs": [
                         "Ewelina Bojczuk ane makore anopfuura 9 eruzivo rwekutsigira vanhu, vanoita mabhizimusi nemakambani munyaya dzemahofisi, dzemabasa, dzemakambani nedzekufamba kwevanhu.",
                         "Anoziva zvakanaka masisitimu emahofisi ePoland uye mashandiro awo. MuE&B Partners anobatsira vanhu vekunze nemakambani kuronga magwaro, mabasa evashandirwi nemaitiro ekugara munyika.",
@@ -1653,6 +1666,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Chido Bennadette Hanyani",
                     "shortName": "Benna",
+                    "highlight": "Benna, hukuk eğitimine ve mesleki deneyime sahiptir. E&B Partners'ta müşterilerin işlemlerinin idari tarafıyla ilgilenir.",
                     "paragraphs": [
                         "Müşterilerinin Benna olarak tanıdığı Chido Bennadette Hanyani, göç, istihdam, compliance ve şirket işleri dahil olmak üzere 8 yılı aşkın uluslararası mesleki deneyime sahiptir.",
                         "Malezya, Güney Afrika ve Polonya'da çalışmış olduğundan yeni bir ülkede hayata ve işe başlamanın ne demek olduğunu iyi bilir. E&B Partners'ta müşterilerin işlemleri sakin bir şekilde ve sonraki adımların net bir planıyla tamamlamasına yardımcı olur.",
@@ -1662,6 +1676,7 @@ export const siteCopy: Record<Locale, SiteCopy> = {
                 {
                     "name": "Ewelina Bojczuk",
                     "shortName": "Ewelina",
+                    "highlight": "Ewelina, hukuk eğitimine ve mesleki deneyime sahiptir. E&B Partners'ta müşterilerin işlemlerinin idari tarafıyla ilgilenir.",
                     "paragraphs": [
                         "Ewelina Bojczuk, bireyleri, girişimcileri ve şirketleri idari, çalışma, şirket ve göçle ilgili konularda destekleme alanında 9 yılı aşkın deneyime sahiptir.",
                         "Polonya idari sistemini ve kurumların pratikte nasıl çalıştığını iyi bilir. E&B Partners'ta yabancıların ve şirketlerin belgelerini, işveren yükümlülüklerini ve göç prosedürlerini düzenlemelerine yardımcı olur.",
